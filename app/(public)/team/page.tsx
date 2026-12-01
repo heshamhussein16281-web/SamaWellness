@@ -1,20 +1,19 @@
 /* Team Page — Locked Variant B
    Navbar + Footer + ContactButton provided by (public)/layout.tsx */
 import type { Metadata } from "next";
-import Script from "next/script";
 import PageHero from "@/components/PageHero";
 import { therapists } from "@/lib/team-data";
 
 export const metadata: Metadata = {
   title: "Licensed Therapists in New Giza & Online | Sama Wellness",
-  description: "Meet our licensed therapists at our New Giza clinic, near Sheikh Zayed & 6th of October. Individual and couples therapy, starting with a free 15-min assessment to match you with the right therapist.",
+  description: "Meet our licensed therapists at our New Giza clinic, near Sheikh Zayed. Start with a free 15-minute assessment to find your right therapist.",
   alternates: {
     canonical: "/team",
     languages: { en: "/team", ar: "/ar/team", "x-default": "/team" },
   },
   openGraph: {
     title: "Licensed Therapists in New Giza & Online | Sama Wellness",
-    description: "Meet our licensed therapists at our New Giza clinic, near Sheikh Zayed & 6th of October. Individual and couples therapy, starting with a free 15-min assessment to match you with the right therapist.",
+    description: "Meet our licensed therapists at our New Giza clinic, near Sheikh Zayed. Start with a free 15-minute assessment to find your right therapist.",
     url: "https://www.samawellnesstherapy.com/team",
   },
 };
@@ -45,7 +44,7 @@ const teamJsonLd = {
 export default function TeamPage() {
   return (
     <>
-      <Script
+      <script
         id="team-json-ld"
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(teamJsonLd) }}

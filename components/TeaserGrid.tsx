@@ -84,7 +84,7 @@ export default function TeaserGrid({ items = teasers }: { items?: Teaser[] }) {
               />
             </div>
             <div className="teaser-card__body">
-              <h3 className="teaser-card__title">{t.title}</h3>
+              <h2 className="teaser-card__title">{t.title}</h2>
               <p className="teaser-card__desc">{t.desc}</p>
               <span className="teaser-card__link">{t.cta} →</span>
             </div>

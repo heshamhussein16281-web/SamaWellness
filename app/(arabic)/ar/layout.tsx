@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from "next";
-import Script from "next/script";
 import { Tajawal } from "next/font/google";
 import NavbarAr from "@/components/ar/NavbarAr";
 import FooterAr from "@/components/ar/FooterAr";
@@ -121,7 +120,7 @@ export default function ArabicPublicLayout({
     <div dir="rtl" lang="ar" className={tajawal.variable}>
       <HtmlLangAr />
       <SourceTagCapture />
-      <Script
+      <script
         id="json-ld-ar"
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdAr) }}

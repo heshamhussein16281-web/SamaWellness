@@ -24,9 +24,9 @@ export const blogPosts: BlogPost[] = [
     slug: "first-therapy-session-what-to-expect",
     title: "What to Expect in Your First Therapy Session",
     metaTitle:
-      "What to Expect in Your First Therapy Session | Sama Wellness Therapy, New Giza",
+      "Your First Therapy Session: What to Expect | Sama Wellness",
     metaDescription:
-      "Wondering what happens in your first therapy session? Here's what to expect — from what your therapist will ask to how it sets the direction for your journey.",
+      "Wondering what happens in your first therapy session? Here's what to expect and how it sets the direction for your journey.",
     excerpt:
       "Your first session is the foundation of your therapeutic journey. Here's what actually happens — and why it's simpler and more reassuring than you think.",
     category: "Therapy Insights",
@@ -80,7 +80,7 @@ If you've been wondering whether it's the right time to start, the honest answer
     title:
       "Contempt: The #1 Predictor of Relationship Breakdown",
     metaTitle:
-      "Contempt in Relationships: The #1 Predictor of Divorce | Gottman Method Therapist, New Giza",
+      "Contempt: The #1 Predictor of Divorce | Sama Wellness",
     metaDescription:
       "Contempt — not conflict — is the strongest predictor of relationship breakdown, according to Gottman research. Learn how couples therapy can help.",
     excerpt:
@@ -122,7 +122,7 @@ At Sama Wellness Therapy, our founder Sama Eissa is a Gottman-trained couples th
     slug: "common-misconceptions-about-therapy-egypt",
     title: "Common Misconceptions About Therapy in Egypt",
     metaTitle:
-      "Common Misconceptions About Therapy in Egypt | Sama Wellness Therapy",
+      "Common Misconceptions About Therapy in Egypt | Sama Wellness",
     metaDescription:
       "Think therapy means someone else decides what's right for you? Here are the most common misconceptions about therapy in Egypt — and what it actually is.",
     excerpt:
@@ -174,7 +174,7 @@ At Sama Wellness Therapy, we work with clients across New Giza and Sheikh Zayed 
     title:
       "Why Couples Therapy Isn't Just for Relationships in Crisis",
     metaTitle:
-      "Couples Therapy Isn't Just for Crisis | Gottman Couples Therapist, New Giza, near Sheikh Zayed",
+      "Couples Therapy Isn't Just for Crisis | Sama Wellness",
     metaDescription:
       "Think couples therapy is only for relationships about to end? Learn why relationships need ongoing maintenance — not just crisis intervention.",
     excerpt:
@@ -218,7 +218,7 @@ At Sama Wellness Therapy, couples come to us at every stage — some in real dis
     title:
       "Why Do People Stay in Relationships With Narcissistic Partners?",
     metaTitle:
-      "Why Do People Stay With Narcissistic Partners? | Sama Wellness Therapy, New Giza",
+      "Why People Stay With Narcissistic Partners | Sama Wellness",
     metaDescription:
       "Why do people stay with narcissistic partners? Breaking the pattern starts with recognizing why it feels familiar. Individual therapy in New Giza.",
     excerpt:
@@ -261,7 +261,7 @@ At Sama Wellness Therapy, our therapists work with individuals navigating exactl
     slug: "talking-about-family-in-therapy",
     title: "Is It Wrong to Talk About Your Family in Therapy?",
     metaTitle:
-      "Is It Wrong to Talk About Your Family in Therapy? | Sama Wellness Therapy, New Giza",
+      "Talking About Your Family in Therapy | Sama Wellness",
     metaDescription:
       "Many clients feel guilty discussing family in therapy. Here's why that's not disloyalty — it's simply telling your story honestly.",
     excerpt:
@@ -303,7 +303,7 @@ At Sama Wellness Therapy, we understand that family dynamics are often central t
     title:
       "The Psychology of People-Pleasing: When Kindness Becomes Self-Neglect",
     metaTitle:
-      "The Psychology of People-Pleasing | Sama Wellness Therapy, New Giza",
+      "The Psychology of People-Pleasing | Sama Wellness",
     metaDescription:
       "People-pleasing often gets mistaken for kindness — but it's frequently a sign of low self-esteem, not generosity. Learn what's really behind it.",
     excerpt:
@@ -352,7 +352,7 @@ At Sama Wellness Therapy, our individual therapy sessions are built around exact
     slug: "can-you-be-religious-and-go-to-therapy",
     title: "Can You Be Religious and Still Go to Therapy?",
     metaTitle:
-      "Can You Be Religious and Still Go to Therapy? | Sama Wellness Therapy, New Giza",
+      "Can You Be Religious and Go to Therapy? | Sama Wellness",
     metaDescription:
       "Does going to therapy mean your faith isn't strong enough? Here's why faith and therapy were never meant to compete — they ask different questions.",
     excerpt:
@@ -395,9 +395,9 @@ At Sama Wellness Therapy, we work with clients across New Giza and Sheikh Zayed 
     slug: "how-to-choose-the-right-therapist",
     title: "How to Choose the Right Therapist for You",
     metaTitle:
-      "How to Choose the Right Therapist | Sama Wellness Therapy, New Giza",
+      "How to Choose the Right Therapist | Sama Wellness",
     metaDescription:
-      "Not every therapist is the right fit. Learn what to look for when choosing a therapist — from specialization to personal connection — and why the match matters.",
+      "Not every therapist is the right fit. Learn what to look for — from specialization to personal connection — and why the match matters.",
     excerpt:
       "Finding a therapist isn't just about credentials. The right match depends on your specific concern, the approach that suits you, and whether you feel genuinely heard.",
     category: "Therapy Insights",
@@ -470,9 +470,9 @@ Sama Wellness Therapy is based in New Giza Meditown, serving clients across New 
     slug: "therapeutic-techniques-and-therapist-credentials",
     title: "Therapeutic Techniques We Offer: A Guide to Our Team's Expertise",
     metaTitle:
-      "Therapy Techniques & Therapist Credentials in New Giza, near Sheikh Zayed | Sama Wellness Therapy",
+      "Therapy Techniques & Therapist Credentials | Sama Wellness",
     metaDescription:
-      "From Gottman Method couples therapy to CBT, DBT, and trauma-focused care — explore the therapeutic techniques and credentialed therapists available at Sama Wellness Therapy.",
+      "From Gottman Method to CBT, DBT, and trauma-focused care — explore the therapeutic techniques and credentialed therapists at Sama Wellness.",
     excerpt:
       "Not all therapy looks the same — and it shouldn't. Here's a guide to the therapeutic techniques available at Sama Wellness Therapy, and which therapists bring each one.",
     category: "Therapy Insights",
@@ -591,7 +591,7 @@ Sessions are available for couples across New Giza, Sheikh Zayed, and the wider 
     slug: "understanding-trauma",
     title: "Understanding Trauma: What It Is, and How It Shows Up in Daily Life",
     metaTitle:
-      "Understanding Trauma & Trauma-Focused Therapy | Sama Wellness Therapy, New Giza, near Sheikh Zayed",
+      "Understanding Trauma & Trauma-Focused Therapy",
     metaDescription:
       "What is trauma, really? Learn what trauma is, how it shows up in daily life, and how trauma-focused therapy at Sama Wellness Therapy can help.",
     excerpt:
@@ -638,9 +638,9 @@ At Sama Wellness Therapy, trauma-informed care is one of our core specialties, w
     slug: "understanding-anxiety-and-therapy",
     title: "Understanding Anxiety, and How Therapy Can Help",
     metaTitle:
-      "Anxiety Therapy in New Giza, near Sheikh Zayed | Sama Wellness Therapy",
+      "Anxiety Therapy in New Giza | Sama Wellness",
     metaDescription:
-      "Constant worry, racing thoughts, or a body that won't relax? Learn how anxiety therapy works at Sama Wellness Therapy in New Giza, near Sheikh Zayed.",
+      "Constant worry, racing thoughts, or a body that won't relax? Learn how anxiety therapy works at Sama Wellness in New Giza, near Sheikh Zayed.",
     excerpt:
       "Anxiety doesn't always look like panic. Sometimes it's a constant low hum of worry, a racing mind at 2 a.m., or a body that stays tense even when nothing is wrong.",
     category: "Self-Care",
@@ -690,8 +690,8 @@ At Sama Wellness Therapy, several of our therapists are trained in CBT and DBT, 
   {
     slug: "is-online-therapy-right-for-you",
     title: "Is Online Therapy Right for You?",
-    metaTitle: "Is Online Therapy Right for You? | Online Therapy Egypt & Saudi Arabia | Sama Wellness",
-    metaDescription: "Wondering if online therapy works? Learn how virtual sessions compare to in-person therapy and who benefits most — available in Arabic & English across Egypt and Saudi Arabia.",
+    metaTitle: "Is Online Therapy Right for You? | Sama Wellness",
+    metaDescription: "Wondering if online therapy works? Learn how virtual sessions compare to in-person therapy and who benefits most — across Egypt and Saudi Arabia.",
     excerpt: "Online therapy has proven to be an effective option for many — but is it right for your situation? Here's an honest look at when it works well, and when in-person is the better fit.",
     category: "Therapy Insights",
     image: "/BLOG/images/online-therapy-cover.jpg",
@@ -824,7 +824,7 @@ You don't need to be having problems to start. Your free 15-minute assessment wi
   {
     slug: "therapy-for-athletes-elite-performance",
     title: "From Good to Elite: How Therapy Helps Athletes Reach Their Next Level",
-    metaTitle: "Therapy for Athletes: The Mental Edge for Elite Performance | Sama Wellness Therapy, New Giza",
+    metaTitle: "Therapy for Athletes: The Mental Edge | Sama Wellness",
     metaDescription: "At the top level, everyone is talented. Learn how therapy and CBT build the focus and confidence that take good athletes further. New Giza & online.",
     excerpt: "When the physical gap between competitors shrinks, the mental gap decides the result. Therapy and CBT help athletes build consistency under pressure, steady confidence, and faster recovery from setbacks.",
     category: "Therapy Insights",
@@ -923,7 +923,7 @@ If you're already good, and you're ready to find out how much further you can go
   {
     slug: "addiction-treatment-egypt",
     title: "How Addiction Is Treated: A Clear Guide to Recovery, From Substances to Screens",
-    metaTitle: "Addiction Treatment & Counseling in New Giza | Sama Wellness Therapy",
+    metaTitle: "Addiction Treatment & Counseling | Sama Wellness",
     metaDescription: "Can every kind of addiction be treated? Learn how recovery works — from substances to gambling and gaming — and what treatment involves. New Giza & online.",
     excerpt: "Addiction can involve substances, behaviors, or both — and each follows a similar cycle in the brain. This guide explains what addiction actually is, why willpower alone rarely works, and how evidence-based treatment helps.",
     category: "Therapy Insights",
@@ -1139,7 +1139,7 @@ Your first step is a 15-minute assessment with Counselor Sama, part of your firs
     title: "What Is DBT, and Who Is It For?",
     metaTitle: "What Is DBT (Dialectical Behavior Therapy)? | Sama Wellness",
     metaDescription:
-      "Intense emotions that feel hard to control? Learn how DBT (Dialectical Behavior Therapy) works, its four skill areas, who it helps and what sessions look like.",
+      "Intense emotions that feel hard to control? Learn how DBT (Dialectical Behavior Therapy) works, its four skill areas, and what sessions look like.",
     excerpt:
       "Some feelings arrive at full volume. DBT teaches you to accept the feeling and change what you do with it, both at the same time.",
     category: "Therapy Insights",

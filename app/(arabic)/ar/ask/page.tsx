@@ -1,7 +1,6 @@
 /* صفحة اسأل سما — Arabic Ask Sama + FAQ Page
    Navbar + Footer + ContactButton provided by ar/layout.tsx */
 import type { Metadata } from "next";
-import Script from "next/script";
 import PageHeroAr from "@/components/ar/PageHeroAr";
 import ScrollReveal from "@/components/ScrollReveal";
 
@@ -257,7 +256,7 @@ const faqJsonLdAr = {
 export default function AskPageAr() {
   return (
     <>
-      <Script
+      <script
         id="faq-jsonld-ar"
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLdAr) }}

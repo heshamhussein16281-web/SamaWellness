@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from "next";
-import Script from "next/script";
 import NavbarMultiPage from "@/components/NavbarMultiPage";
 import Footer from "@/components/Footer";
 import ContactButton from "@/components/ContactButton";
@@ -13,7 +12,7 @@ export const metadata: Metadata = {
     apple: "/logo.png",
   },
   title: "Therapist in New Giza, near Sheikh Zayed | Sama Wellness",
-  description: "Individual, couples, child & teen therapy at our New Giza clinic, near Sheikh Zayed & 6th of October. Start with a free 15-minute assessment with Counselor Sama.",
+  description: "Individual, couples, child & teen therapy at our New Giza clinic, near Sheikh Zayed. Start with a free 15-minute assessment with Counselor Sama.",
   alternates: {
     canonical: "/",
     languages: {
@@ -24,7 +23,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Therapist in New Giza, near Sheikh Zayed | Sama Wellness",
-    description: "Individual, couples, child & teen therapy at our New Giza clinic, near Sheikh Zayed & 6th of October. Start with a free 15-minute assessment with Counselor Sama.",
+    description: "Individual, couples, child & teen therapy at our New Giza clinic, near Sheikh Zayed. Start with a free 15-minute assessment with Counselor Sama.",
     url: "https://www.samawellnesstherapy.com",
     siteName: "Sama Wellness Therapy",
     locale: "en_EG",
@@ -41,7 +40,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Therapist in New Giza, near Sheikh Zayed | Sama Wellness",
-    description: "Individual, couples, child & teen therapy at our New Giza clinic, near Sheikh Zayed & 6th of October. Start with a free 15-minute assessment with Counselor Sama.",
+    description: "Individual, couples, child & teen therapy at our New Giza clinic, near Sheikh Zayed. Start with a free 15-minute assessment with Counselor Sama.",
     images: ["https://www.samawellnesstherapy.com/room.jpg"],
   },
   other: {
@@ -114,7 +113,7 @@ export const viewport: Viewport = {
 export default function PublicLayout({ children }: { children: React.ReactNode }) {
   return (
     <RootHtmlShell lang="en">
-      <Script
+      <script
         id="json-ld"
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
