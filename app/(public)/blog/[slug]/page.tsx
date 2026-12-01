@@ -1,5 +1,4 @@
 import { Metadata } from "next";
-import Script from "next/script";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -204,13 +203,13 @@ export default async function BlogPostPage({
 
   return (
     <>
-      <Script
+      <script
         id="blog-jsonld"
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       {faqJsonLd && (
-        <Script
+        <script
           id="blog-faq-jsonld"
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}

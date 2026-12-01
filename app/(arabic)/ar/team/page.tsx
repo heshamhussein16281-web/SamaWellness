@@ -1,7 +1,6 @@
 /* صفحة الفريق — Arabic Team Page
    Navbar + Footer + ContactButton provided by ar/layout.tsx */
 import type { Metadata } from "next";
-import Script from "next/script";
 import PageHeroAr from "@/components/ar/PageHeroAr";
 import ScrollReveal from "@/components/ScrollReveal";
 import { therapistsAr } from "@/lib/team-data-ar";
@@ -45,7 +44,7 @@ const teamJsonLdAr = {
 export default function TeamPageAr() {
   return (
     <>
-      <Script
+      <script
         id="team-json-ld-ar"
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(teamJsonLdAr) }}

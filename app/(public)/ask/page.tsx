@@ -1,7 +1,6 @@
 /* Ask Sama + FAQ Page — Locked Variant B (centered intro)
    Navbar + Footer + ContactButton provided by (public)/layout.tsx */
 import type { Metadata } from "next";
-import Script from "next/script";
 import PageHero from "@/components/PageHero";
 
 export const metadata: Metadata = {
@@ -257,7 +256,7 @@ const faqJsonLd = {
 export default function AskPage() {
   return (
     <>
-      <Script
+      <script
         id="faq-jsonld"
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}

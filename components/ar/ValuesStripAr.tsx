@@ -27,7 +27,7 @@ export default function ValuesStripAr() {
             <span className="values-strip__icon">
               <v.icon size={48} strokeWidth={1.5} />
             </span>
-            <h3 className="values-strip__title">{v.title}</h3>
+            <h2 className="values-strip__title">{v.title}</h2>
             <p className="values-strip__desc">{v.desc}</p>
           </div>
         ))}
