@@ -104,6 +104,8 @@ Healthy relationships are built on **adoration and admiration** — a genuine se
 
 Contempt directly attacks that foundation. When disrespect enters a relationship, it creates a confusing, destabilizing question: *how can I be someone special in this relationship, while also being looked down on by the very person who chose me?* That contradiction undermines a person's sense of safety and belonging within the relationship — often more than any single argument could.
 
+Contempt often travels alongside unprocessed anger on one or both sides of a disagreement — if that's part of your pattern too, <a style="color:var(--color-burgundy);text-decoration:underline;" href="/blog/what-anger-is-telling-you">understanding what your anger is really telling you</a> can be a useful next step.
+
 ## Why This Matters for Couples Therapy
 
 Understanding contempt as a specific, identifiable pattern — rather than just "we argue a lot" — changes how a relationship can be repaired. In couples therapy, the goal isn't simply reducing conflict. It's identifying whether contempt has taken root, understanding where it came from, and rebuilding the respect and admiration that relationships depend on to feel secure.
@@ -157,7 +159,7 @@ The therapist's role is to help you access your own insight — not to speak for
 ## Other Common Misconceptions Worth Addressing
 
 **"Therapy is only for people in crisis."**
-You don't need to hit rock bottom to benefit from therapy. It's just as valuable for building self-understanding, improving relationships, and developing self-confidence — long before a crisis ever arrives.
+You don't need to hit rock bottom to benefit from therapy. It's just as valuable for building self-understanding, improving relationships, and developing self-confidence — long before a crisis ever arrives. This misconception is especially common among men, many of whom wait years longer than they need to before reaching out — see <a style="color:var(--color-burgundy);text-decoration:underline;" href="/blog/therapy-for-men-egypt">why asking for help isn't weakness</a>.
 
 **"Going to therapy means something is wrong with me."**
 Often, it's the opposite. Recognizing that you want to understand yourself better, break a repeating pattern, or handle a life transition with more support isn't a sign of weakness — it's a sign of self-awareness.
@@ -287,6 +289,8 @@ But strip away that halo, and what's left is simple: parents are people. People 
 When you talk about your family in therapy, you're not passing judgment on them. **You're explaining your own history.**
 
 Childhood experiences and our relationships with our parents shape our personalities, our emotional patterns, and how we approach relationships as adults, in ways that run deep. Understanding that history isn't an act of blame — it's a necessary part of understanding yourself. Once that history is understood, it becomes possible to recognize why we behave the way we do, and to start making more conscious choices going forward, rather than repeating inherited patterns without realizing it.
+
+This extends to learned patterns around conflict, too — if <a style="color:var(--color-burgundy);text-decoration:underline;" href="/blog/what-anger-is-telling-you">anger was handled a certain way</a> in your home growing up, it's worth understanding how that pattern still shows up for you today.
 
 ## What Therapy Actually Asks of You Here
 
@@ -907,7 +911,7 @@ Like any skill, it works best when it's practiced every day in training, so it's
 
 ## You Don't Need a Problem to Start
 
-Athletes work with strength coaches, nutritionists, and physiotherapists not because they're failing, but because they want an edge. Therapy can play the same role for the mind. Sessions are built around your goals, your sport, and your season — whether you're preparing for a major championship, chasing selection, moving up to a professional level, or simply wanting to compete with more freedom and enjoyment.
+Athletes work with strength coaches, nutritionists, and physiotherapists not because they're failing, but because they want an edge. Therapy can play the same role for the mind. Sessions are built around your goals, your sport, and your season — whether you're preparing for a major championship, chasing selection, moving up to a professional level, or simply wanting to compete with more freedom and enjoyment. That's just as true off the field — <a style="color:var(--color-burgundy);text-decoration:underline;" href="/blog/therapy-for-men-egypt">asking for help is a decision, not a weakness</a>, whether the pressure you're carrying is competitive or personal.
 
 ## Therapy for Athletes at Sama Wellness Therapy
 
@@ -1227,6 +1231,193 @@ Not sure if DBT is the right fit? That's what your free 15-minute assessment wit
 
 
 **Your feelings make sense, and you can still learn new ways to respond.** If that's where you are right now, that's exactly what sessions are for.`,
+  },
+  {
+    slug: "therapy-for-men-egypt",
+    title: "Therapy for Men: Why Asking for Help Isn't Weakness",
+    metaTitle: "Therapy for Men in Egypt: Asking for Help | Sama Wellness",
+    metaDescription:
+      "Many men carry stress, anger or exhaustion in silence. Learn how distress shows up in men, and why asking for help is strength, not weakness.",
+    excerpt:
+      "When men don't talk about what they feel, it comes out another way: as anger, overwork or silence. Asking for help is a decision, not a weakness.",
+    category: "Therapy Insights",
+    image: "/BLOG/images/therapy-for-men-egypt.jpg",
+    readTime: "5 min read",
+    date: "December 2026",
+    publishDate: "2026-12-02",
+    author: "Counselor Sama",
+    faqs: [
+      {
+        question: "Can I ask for a male therapist?",
+        answer:
+          "Yes. Our team includes male therapists, clinical psychologist Mohamed Torkey and counsellor Kareem Nagi. During your assessment, you can say if you'd feel more comfortable with a man, and that preference is part of how we match you.",
+      },
+      {
+        question: "Is therapy for men confidential?",
+        answer:
+          "Completely. What you share in sessions stays between you and your therapist, within the standard professional limits around safety.",
+      },
+      {
+        question: "Do I need to know exactly what's wrong before I start?",
+        answer:
+          "No. Many men start with \"something isn't right\" or \"I'm always angry and I don't know why.\" Working that out is part of what therapy is for.",
+      },
+    ],
+    content: `Many men grow up hearing some version of the same message: be strong, handle it yourself, don't complain. It's often said with love, by fathers and families who want their sons to be capable and resilient. But when it comes to **therapy for men**, that message can quietly keep someone from getting help for years.
+
+Feelings don't disappear when they go unspoken. They find another way out: through irritability, long hours at work, withdrawal, or a body that's constantly tense. Choosing to understand what's happening inside you isn't weakness. It's one of the most deliberate, responsible decisions a person can make.
+
+## Why Men Often Delay Seeking Help
+
+Men tend to reach out for psychological support later than women, often only when something has reached a breaking point. In Egypt and the wider region, a few pressures make that delay even more common:
+
+- **The provider role.** Many men feel responsible for holding everything together, financially and emotionally, for the people around them. Admitting strain can feel like letting them down.
+- **Privacy.** There's often a strong sense that personal struggles should stay inside the home, or inside oneself.
+- **The idea that therapy is "for other people."** For people in crisis, or for people who can't cope. Not for someone who still goes to work every day. (We unpack this and other <a style="color:var(--color-burgundy);text-decoration:underline;" href="/blog/common-misconceptions-about-therapy-egypt">common misconceptions about therapy in Egypt</a>.)
+
+None of these come from a bad place. But together, they can keep a man carrying something heavy for years longer than he needs to.
+
+## How Stress and Distress Show Up in Men
+
+Men's distress doesn't always look like sadness. It often shows up as:
+
+- Irritability or a short temper, especially at home
+- Working longer and longer hours, or never being able to switch off
+- Withdrawing from family and friends, or going quiet in conversations that matter
+- Physical symptoms: poor sleep, headaches, tension, stomach problems
+- Relying more on distractions, such as phones, gaming or smoking, to avoid thinking
+- A sense of numbness, or that nothing feels particularly meaningful anymore
+
+If several of these sound familiar, it isn't a sign that you're failing. It's a sign that something deserves your attention. If anger is the part that stands out, <a style="color:var(--color-burgundy);text-decoration:underline;" href="/blog/what-anger-is-telling-you">our article on what your anger is trying to tell you</a> goes deeper.
+
+## What Therapy for Men Actually Looks Like
+
+Many men expect therapy to be about crying, or about being asked how they "feel" over and over. In practice, it's usually much more practical than that.
+
+Therapy is a structured conversation with a trained professional, focused on understanding what's driving the stress, anger or exhaustion, and building concrete tools to manage it. Depending on your goals, sessions might focus on:
+
+- Understanding the source of persistent stress, <a style="color:var(--color-burgundy);text-decoration:underline;" href="/blog/understanding-anxiety-and-therapy">anxiety</a> or anger
+- Communication in your marriage or relationship
+- Pressure at work, career decisions, or burnout
+- Patterns from your own upbringing that still shape how you react today
+- Practical techniques, often from <a style="color:var(--color-burgundy);text-decoration:underline;" href="/blog/cbt-therapy-explained">CBT</a>, for managing difficult thoughts and moments
+
+You set the pace, and you decide what you're ready to talk about. If you're curious what the very first hour involves, here's <a style="color:var(--color-burgundy);text-decoration:underline;" href="/blog/first-therapy-session-what-to-expect">what to expect in your first therapy session</a>.
+
+## Strength Looks Different Than We Were Taught
+
+There's a quiet kind of strength in deciding to understand yourself better, not just for your own sake, but for the people who depend on you. A man who understands his own reactions is a calmer husband, a more present father and a clearer decision-maker. Therapy isn't a step away from responsibility. Very often, it's a step toward it.
+
+## Frequently Asked Questions
+
+**Can I ask for a male therapist?** Yes. Our team includes male therapists, clinical psychologist Mohamed Torkey and counsellor Kareem Nagi. During your assessment, you can say if you'd feel more comfortable with a man, and that preference is part of how we match you.
+
+**Is therapy for men confidential?** Completely. What you share in sessions stays between you and your therapist, within the standard professional limits around safety.
+
+**Do I need to know exactly what's wrong before I start?** No. Many men start with "something isn't right" or "I'm always angry and I don't know why." Working that out is part of what therapy is for.
+
+## Therapy for Men in New Giza, near Sheikh Zayed
+
+At Sama Wellness Therapy, we work with men from New Giza and Sheikh Zayed: professionals, fathers, husbands, and young men just starting out. Sessions are private and confidential, in Arabic and English, in person at our New Giza clinic near Sheikh Zayed and 6th of October, or online for clients outside Giza and in Saudi Arabia.
+
+Your first step is a free 15-minute assessment with Counselor Sama, so we can match you with the therapist best suited to what you're dealing with. If you've been carrying something on your own for too long, that's exactly what sessions are for.
+
+
+**Asking for help is a decision, not a weakness.**`,
+  },
+  {
+    slug: "what-anger-is-telling-you",
+    title: "What Your Anger Is Trying to Tell You",
+    metaTitle: "Understanding Anger: What It's Really Telling You | Sama",
+    metaDescription:
+      "Anger isn't the enemy. Learn what sits underneath it, the difference between healthy and harmful anger, and how anger management therapy can help.",
+    excerpt:
+      "Anger is a messenger. More often than not, it's standing guard over something softer underneath: hurt, fear or shame.",
+    category: "Self-Care",
+    image: "/BLOG/images/what-anger-is-telling-you.jpg",
+    readTime: "5 min read",
+    date: "December 2026",
+    publishDate: "2026-12-02",
+    author: "Counselor Sama",
+    faqs: [
+      {
+        question: "Is anger a mental health problem?",
+        answer:
+          "No. Anger is a normal emotion. It becomes a problem when it's frequent, intense, hard to control, or harming your relationships, work or health.",
+      },
+      {
+        question: "Can therapy really help with anger issues?",
+        answer:
+          "Yes. Approaches like CBT, DBT and Gestalt therapy help people recognize triggers earlier, understand what's underneath, and respond in ways they don't regret.",
+      },
+      {
+        question: "What if I swallow my anger instead of exploding?",
+        answer:
+          "That's just as worth working on. Suppressed anger often turns into resentment, distance or physical symptoms. Therapy helps you express it safely instead.",
+      },
+    ],
+    content: `Anger has a bad reputation. It gets us into arguments, damages relationships, and leaves us feeling ashamed afterwards. So many people learn to do one of two things with it: let it explode, or swallow it completely.
+
+Neither works well for long. That's because anger itself isn't the problem. Good **anger management** doesn't start with getting rid of anger. It starts with understanding it, because anger is a messenger, and the message is usually worth hearing.
+
+## What Anger Actually Is
+
+Anger is a natural emotion that signals something feels wrong: a boundary has been crossed, a need hasn't been met, or something we value is under threat. In that sense, anger can be protective and even useful. It gives us the energy to stand up for ourselves and others.
+
+But anger is also often what psychologists describe as a **secondary emotion**. It shows up quickly, on the surface, to protect something more vulnerable underneath.
+
+## The Iceberg Underneath
+
+A helpful way to picture anger is as the tip of an iceberg. Above the water is the part everyone sees: the raised voice, the sharp words, the slammed door. Below the waterline are the feelings that are harder to show:
+
+- **Hurt:** "You don't care about what matters to me."
+- **Fear:** "I'm going to lose this, or lose you."
+- **Shame:** "I feel small, judged or not good enough."
+- **Exhaustion:** "I have nothing left, and no one sees it."
+- **Helplessness:** "Nothing I do changes anything."
+
+Anger feels stronger and safer than these feelings, so it often steps in front of them. Understanding what's underneath is usually the key to responding differently.
+
+## Healthy Anger vs Harmful Anger
+
+Healthy anger is proportionate, expressed clearly, and aimed at solving a problem: "I felt dismissed when that decision was made without me. I want us to decide these things together."
+
+Anger becomes harmful when it:
+
+- Comes out as shouting, insults, threats or <a style="color:var(--color-burgundy);text-decoration:underline;" href="/blog/contempt-predicts-relationship-breakdown-gottman">contempt</a>
+- Is far stronger than the situation calls for
+- Is directed at people who aren't the cause, often family at the end of a hard day
+- Leaves you or others feeling unsafe
+- Is so suppressed that it turns into resentment, coldness or physical tension
+
+Swallowed anger doesn't disappear. It often reappears as irritability, headaches, sleep problems, or a slow, quiet distance in relationships. (For many men in particular, anger is the main way distress shows; see <a style="color:var(--color-burgundy);text-decoration:underline;" href="/blog/therapy-for-men-egypt">therapy for men</a>.)
+
+## What Anger Management Therapy Looks Like
+
+Therapy isn't about getting rid of anger. It's about understanding it, and choosing what to do with it. Sessions might involve:
+
+- Identifying your triggers and the early body signals that anger is building
+- Exploring what sits underneath the anger, often with present-moment awareness work from **Gestalt therapy**, which helps you notice what you're feeling as it happens
+- Learning practical skills from <a style="color:var(--color-burgundy);text-decoration:underline;" href="/blog/dbt-therapy-explained">DBT</a> to pause, regulate and respond rather than react
+- Practicing how to express anger clearly and respectfully, so the message is heard
+- Understanding patterns from your past, such as how anger was handled in your family growing up (it's healthy to <a style="color:var(--color-burgundy);text-decoration:underline;" href="/blog/talking-about-family-in-therapy">talk about your family in therapy</a>)
+
+## Frequently Asked Questions
+
+**Is anger a mental health problem?** No. Anger is a normal emotion. It becomes a problem when it's frequent, intense, hard to control, or harming your relationships, work or health.
+
+**Can therapy really help with anger issues?** Yes. Approaches like <a style="color:var(--color-burgundy);text-decoration:underline;" href="/blog/cbt-therapy-explained">CBT</a>, DBT and Gestalt therapy help people recognize triggers earlier, understand what's underneath, and respond in ways they don't regret.
+
+**What if I swallow my anger instead of exploding?** That's just as worth working on. Suppressed anger often turns into resentment, distance or physical symptoms. Therapy helps you express it safely instead.
+
+## Anger Support in New Giza, near Sheikh Zayed
+
+At Sama Wellness Therapy, our therapists work with individuals and couples from New Giza and Sheikh Zayed who want a better relationship with their anger. Sessions are confidential and in Arabic and English, in person at our New Giza clinic near Sheikh Zayed and 6th of October, or online for clients outside Giza and in Saudi Arabia.
+
+Your first step is a free 15-minute assessment with Counselor Sama, to match you with the right therapist. If your anger has been costing you more than it should, that's exactly what sessions are for.
+
+
+**Anger is a message worth hearing, not a feeling to fear.**`,
   },
 ];
 
