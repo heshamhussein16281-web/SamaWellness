@@ -3042,6 +3042,29 @@ textarea.form-input {
 }
 
 /* ========================================
+   LOCAL SEO SECTIONS — AR SERVICES PAGE (Action 30)
+   Layout only — heading/paragraph typography reuses
+   .services-intro-split__heading / __desc.
+   ======================================== */
+
+.local-seo-ar {
+  padding: var(--space-2xl) var(--space-lg);
+}
+
+.local-seo-ar__inner {
+  max-width: 700px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}
+
+.local-seo-ar__block {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ========================================
    WHO IS THIS FOR — LIST (preview only)
    ======================================== */
 

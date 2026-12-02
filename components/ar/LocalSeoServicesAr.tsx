@@ -1,0 +1,59 @@
+/* محتوى محلي لصفحة الخدمات (عربي) — نيو جيزة، الشيخ زايد، ٦ أكتوبر، استشارات زوجية، أونلاين
+   Reuses the page's existing heading/paragraph styles (.services-intro-split__heading / __desc);
+   only new CSS is layout-only section/container sizing (.local-seo-ar). */
+
+export default function LocalSeoServicesAr() {
+  return (
+    <section className="local-seo-ar" aria-label="دكتور نفسي في نيو جيزة والمناطق القريبة">
+      <div className="local-seo-ar__inner">
+        <div className="local-seo-ar__block">
+          <h2 className="services-intro-split__heading">دكتور نفسي في نيو جيزة</h2>
+          <p className="services-intro-split__desc">
+            عيادتنا في Meditown - B1 - C031، نيو جيزة. بتقابل معالجين مرخصين في مكان هادي مصمم عشان تحس بالراحة.
+            بنبدأ بتقييم مجاني ١٥ دقيقة، وبنختارلك بعده المعالج المناسب لحالتك.
+          </p>
+          <p className="services-intro-split__desc">
+            <a href="/ar/blog/cbt-therapy-explained">اعرف أكتر عن العلاج المعرفي السلوكي</a>
+          </p>
+        </div>
+
+        <div className="local-seo-ar__block">
+          <h2 className="services-intro-split__heading">دكتور نفسي قريب من الشيخ زايد</h2>
+          <p className="services-intro-split__desc">
+            لو ساكن في الشيخ زايد، فالعيادة في نيو جيزة هي أقرب مكان تقدر تاخد فيه جلساتك حضوريًا. مفيش
+            لينا فرع في الشيخ زايد، والعنوان الوحيد هو نيو جيزة.
+          </p>
+        </div>
+
+        <div className="local-seo-ar__block">
+          <h2 className="services-intro-split__heading">معالج نفسي لأهالي ٦ أكتوبر</h2>
+          <p className="services-intro-split__desc">
+            لو ساكن في ٦ أكتوبر، عيادتنا بنيو جيزة قريبة منك. بنقدّم علاج فردي واستشارات زوجية وجلسات
+            جماعية مع معالجين مرخصين.
+          </p>
+        </div>
+
+        <div className="local-seo-ar__block">
+          <h2 className="services-intro-split__heading">استشارات زوجية</h2>
+          <p className="services-intro-split__desc">
+            جلسات للأزواج مع معالجين مرخصين: تواصل أحسن، وحل للخلافات المتكررة، وقرارات مصيرية مع بعض.
+            وللمقبلين على الزواج في{" "}
+            <a href="/ar/blog/premarital-counseling-communication-conflict">استشارات ما قبل الزواج</a>{" "}
+            عشان تبدأوا بأساس واضح.
+          </p>
+          <p className="services-intro-split__desc">
+            <a href="/ar/blog/gottman-method-couples-therapy-explained">اعرف أكتر عن منهج جوتمان</a>
+          </p>
+        </div>
+
+        <div className="local-seo-ar__block">
+          <h2 className="services-intro-split__heading">علاج نفسي أونلاين</h2>
+          <p className="services-intro-split__desc">
+            الجلسات الحضورية هي الأساس في عيادتنا بنيو جيزة. وللعملاء خارج الجيزة أو في السعودية، بنقدّم
+            جلسات أونلاين مع نفس المعالجين.
+          </p>
+        </div>
+      </div>
+    </section>
+  );
+}
