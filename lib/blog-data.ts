@@ -6,6 +6,9 @@ export interface BlogPost {
   excerpt: string;
   category: string;
   image: string;
+  // Optional: CSS object-position for the hero image crop (e.g. "center 25%").
+  // Defaults to "center" when omitted.
+  imagePosition?: string;
   readTime: string;
   date: string;
   publishDate: string;
@@ -1242,6 +1245,7 @@ Not sure if DBT is the right fit? That's what your free 15-minute assessment wit
       "When men don't talk about what they feel, it comes out another way: as anger, overwork or silence. Asking for help is a decision, not a weakness.",
     category: "Therapy Insights",
     image: "/BLOG/images/therapy-for-men-egypt.jpg",
+    imagePosition: "center 25%",
     readTime: "5 min read",
     date: "December 2026",
     publishDate: "2026-12-02",

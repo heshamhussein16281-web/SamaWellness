@@ -238,7 +238,7 @@ export default async function BlogPostPageAr({
           alt={post.title}
           fill
           sizes="100vw"
-          style={{ objectFit: "cover" }}
+          style={{ objectFit: "cover", objectPosition: post.imagePosition || "center" }}
         />
         <div
           style={{
