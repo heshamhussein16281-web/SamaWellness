@@ -9,11 +9,11 @@ export default function LocalSeoServicesAr() {
         <div className="local-seo-ar__block">
           <h2 className="services-intro-split__heading">دكتور نفسي في نيو جيزة</h2>
           <p className="services-intro-split__desc">
-            عيادتنا في Meditown - B1 - C031، نيو جيزة. بتقابل معالجين مرخصين في مكان هادي مصمم عشان تحس بالراحة.
+            عيادتنا في ميدتاون - B1 - C031، نيو جيزة. بتقابل معالجين مرخصين في مكان هادي مصمم عشان تحس بالراحة.
             بنبدأ بتقييم مجاني ١٥ دقيقة، وبنختارلك بعده المعالج المناسب لحالتك.
           </p>
           <p className="services-intro-split__desc">
-            <a href="/ar/blog/cbt-therapy-explained">اعرف أكتر عن العلاج المعرفي السلوكي</a>
+            <a className="local-seo-ar__link" href="/ar/blog/cbt-therapy-explained">اعرف أكتر عن العلاج المعرفي السلوكي</a>
           </p>
         </div>
 
@@ -38,11 +38,11 @@ export default function LocalSeoServicesAr() {
           <p className="services-intro-split__desc">
             جلسات للأزواج مع معالجين مرخصين: تواصل أحسن، وحل للخلافات المتكررة، وقرارات مصيرية مع بعض.
             وللمقبلين على الزواج في{" "}
-            <a href="/ar/blog/premarital-counseling-communication-conflict">استشارات ما قبل الزواج</a>{" "}
+            <a className="local-seo-ar__link" href="/ar/blog/premarital-counseling-communication-conflict">استشارات ما قبل الزواج</a>{" "}
             عشان تبدأوا بأساس واضح.
           </p>
           <p className="services-intro-split__desc">
-            <a href="/ar/blog/gottman-method-couples-therapy-explained">اعرف أكتر عن منهج جوتمان</a>
+            <a className="local-seo-ar__link" href="/ar/blog/gottman-method-couples-therapy-explained">اعرف أكتر عن منهج جوتمان</a>
           </p>
         </div>
 
