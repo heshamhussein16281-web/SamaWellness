@@ -3204,6 +3204,17 @@ textarea.form-input {
   margin-right: auto;
 }
 
+.inline-link {
+  color: var(--color-burgundy);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(123, 45, 62, 0.3);
+  transition: var(--transition-base);
+}
+
+.inline-link:hover {
+  border-bottom-color: var(--color-burgundy);
+}
+
 @media (max-width: 768px) {
   .what-we-treat__chips {
     gap: var(--space-xs);
