@@ -3066,7 +3066,8 @@ textarea.form-input {
 
 .local-seo-ar__heading {
   font-family: var(--font-display);
-  color: var(--color-charcoal);
+  color: #3F3F3F;
+  font-weight: 700;
   font-size: 24px;
   line-height: 1.3;
   margin: 0 0 var(--space-xs);
