@@ -8,7 +8,7 @@ import BookingModalAr from "./BookingModalAr";
 const steps = [
   { icon: PhoneCall, title: "احجز تقييمك", desc: "مكالمة مجانية ١٥ دقيقة مع الكاونسلر سما." },
   { icon: UserCheck, title: "معالج مُختار خصيصاً ليك", desc: "الكاونسلر سما بتختار المعالج المناسب ليك." },
-  { icon: HeartHandshake, title: "ابدأ رحلتك", desc: "ابدأ العلاج مع حد فعلاً بيفهمك." },
+  { icon: HeartHandshake, title: "ابدأ رحلتك", desc: "ابدأ جلساتك مع أخصائي نفسي فعلاً بيفهمك." },
 ];
 
 export default function HowItWorksIconsAr() {
@@ -21,7 +21,7 @@ export default function HowItWorksIconsAr() {
         className="how-it-works__desc"
         style={{ textAlign: "center", maxWidth: "680px", margin: "0 auto var(--space-xl)" }}
       >
-        عيادتنا في نيو جيزة، قريبة من الشيخ زايد و٦ أكتوبر، والجلسات متاحة أونلاين لخارج الجيزة.
+        دكتور نفسي في عيادتنا بنيو جيزة، قريبة من الشيخ زايد و٦ أكتوبر، والجلسات متاحة أونلاين لخارج الجيزة.
       </p>
       <div className="how-it-works__grid">
         {steps.map((s, i) => {

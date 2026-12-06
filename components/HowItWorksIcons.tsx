@@ -9,7 +9,7 @@ import BookingModal from "./BookingModal";
 const steps = [
   { icon: PhoneCall, title: "Book Your Assessment", desc: "A free 15-minute call with Counselor Sama." },
   { icon: UserCheck, title: "Get Personally Matched", desc: "Counselor Sama selects the right therapist for you." },
-  { icon: HeartHandshake, title: "Begin Your Journey", desc: "Start therapy with someone who truly understands you." },
+  { icon: HeartHandshake, title: "Begin Your Journey", desc: "Start therapy with a psychologist who truly understands you." },
 ];
 
 export default function HowItWorksIcons() {
