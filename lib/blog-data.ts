@@ -12,6 +12,9 @@ export interface BlogPost {
   readTime: string;
   date: string;
   publishDate: string;
+  // Optional: ISO date string for when the post's content was last
+  // substantively updated. Falls back to publishDate when omitted.
+  updatedDate?: string;
   author: string;
   featured?: boolean;
   content: string;
@@ -1249,6 +1252,7 @@ Not sure if DBT is the right fit? That's what your free 15-minute assessment wit
     readTime: "5 min read",
     date: "December 2026",
     publishDate: "2026-12-02",
+    updatedDate: "2026-12-07",
     author: "Counselor Sama",
     faqs: [
       {
@@ -1314,7 +1318,7 @@ There's a quiet kind of strength in deciding to understand yourself better, not 
 
 ## Frequently Asked Questions
 
-**Can I ask for a male therapist?** Yes. Our team includes male therapists, clinical psychologist Mohamed Torkey and counsellor Kareem Nagi. During your assessment, you can say if you'd feel more comfortable with a man, and that preference is part of how we match you.
+**Can I ask for a male therapist?** Yes. Our team includes <a style="color:var(--color-burgundy);text-decoration:underline;" href="/team">male therapists</a>, clinical psychologist Mohamed Torkey and counsellor Kareem Nagi. During your assessment, you can say if you'd feel more comfortable with a man, and that preference is part of how we match you.
 
 **Is therapy for men confidential?** Completely. What you share in sessions stays between you and your therapist, within the standard professional limits around safety.
 
@@ -1322,9 +1326,11 @@ There's a quiet kind of strength in deciding to understand yourself better, not 
 
 ## Therapy for Men in New Giza, near Sheikh Zayed
 
-At Sama Wellness Therapy, we work with men from New Giza and Sheikh Zayed: professionals, fathers, husbands, and young men just starting out. Sessions are private and confidential, in Arabic and English, in person at our New Giza clinic near Sheikh Zayed and 6th of October, or online for clients outside Giza and in Saudi Arabia.
+At Sama Wellness Therapy, we work with men from New Giza and Sheikh Zayed: professionals, fathers, husbands, and young men just starting out. Our <a style="color:var(--color-burgundy);text-decoration:underline;" href="/services">therapy sessions</a> are private and confidential, in Arabic and English, in person at our New Giza clinic near Sheikh Zayed and 6th of October, or online for clients outside Giza and in Saudi Arabia.
 
 Your first step is a free 15-minute assessment with Counselor Sama, so we can match you with the therapist best suited to what you're dealing with. If you've been carrying something on your own for too long, that's exactly what sessions are for.
+
+If you or someone else is in immediate danger, please call emergency services right away: EMERGENCY_NUMBERS_TODO.
 
 
 **Asking for help is a decision, not a weakness.**`,
@@ -1332,7 +1338,7 @@ Your first step is a free 15-minute assessment with Counselor Sama, so we can ma
   {
     slug: "what-anger-is-telling-you",
     title: "What Your Anger Is Trying to Tell You",
-    metaTitle: "Understanding Anger: What It's Really Telling You | Sama",
+    metaTitle: "Anger Management: What Your Anger Is Telling You | Sama",
     metaDescription:
       "Anger isn't the enemy. Learn what sits underneath it, the difference between healthy and harmful anger, and how anger management therapy can help.",
     excerpt:
@@ -1342,17 +1348,18 @@ Your first step is a free 15-minute assessment with Counselor Sama, so we can ma
     readTime: "5 min read",
     date: "December 2026",
     publishDate: "2026-12-02",
+    updatedDate: "2026-12-07",
     author: "Counselor Sama",
     faqs: [
       {
         question: "Is anger a mental health problem?",
         answer:
-          "No. Anger is a normal emotion. It becomes a problem when it's frequent, intense, hard to control, or harming your relationships, work or health.",
+          "Not on its own. Anger is a normal emotion. It becomes a problem when it's frequent, intense, hard to control, or harming your relationships, work or health. Sometimes it can also be a sign of something else, such as depression, anxiety, trauma or ADHD, which a therapist can help you look into.",
       },
       {
         question: "Can therapy really help with anger issues?",
         answer:
-          "Yes. Approaches like CBT, DBT and Gestalt therapy help people recognize triggers earlier, understand what's underneath, and respond in ways they don't regret.",
+          "Yes, for many people. Approaches like CBT, DBT and Gestalt therapy can help people recognize triggers earlier, understand what's underneath, and respond in ways they don't regret.",
       },
       {
         question: "What if I swallow my anger instead of exploding?",
@@ -1408,17 +1415,19 @@ Therapy isn't about getting rid of anger. It's about understanding it, and choos
 
 ## Frequently Asked Questions
 
-**Is anger a mental health problem?** No. Anger is a normal emotion. It becomes a problem when it's frequent, intense, hard to control, or harming your relationships, work or health.
+**Is anger a mental health problem?** Not on its own. Anger is a normal emotion. It becomes a problem when it's frequent, intense, hard to control, or harming your relationships, work or health. Sometimes it can also be a sign of something else, such as depression, anxiety, trauma or ADHD, which a therapist can help you look into.
 
-**Can therapy really help with anger issues?** Yes. Approaches like <a style="color:var(--color-burgundy);text-decoration:underline;" href="/blog/cbt-therapy-explained">CBT</a>, DBT and Gestalt therapy help people recognize triggers earlier, understand what's underneath, and respond in ways they don't regret.
+**Can therapy really help with anger issues?** Yes, for many people. Approaches like <a style="color:var(--color-burgundy);text-decoration:underline;" href="/blog/cbt-therapy-explained">CBT</a>, DBT and Gestalt therapy can help people recognize triggers earlier, understand what's underneath, and respond in ways they don't regret.
 
 **What if I swallow my anger instead of exploding?** That's just as worth working on. Suppressed anger often turns into resentment, distance or physical symptoms. Therapy helps you express it safely instead.
 
 ## Anger Support in New Giza, near Sheikh Zayed
 
-At Sama Wellness Therapy, our therapists work with individuals and couples from New Giza and Sheikh Zayed who want a better relationship with their anger. Sessions are confidential and in Arabic and English, in person at our New Giza clinic near Sheikh Zayed and 6th of October, or online for clients outside Giza and in Saudi Arabia.
+At Sama Wellness Therapy, <a style="color:var(--color-burgundy);text-decoration:underline;" href="/team">our therapists</a> work with <a style="color:var(--color-burgundy);text-decoration:underline;" href="/services">individuals and couples</a> from New Giza and Sheikh Zayed who want a better relationship with their anger. Sessions are confidential and in Arabic and English, in person at our New Giza clinic near Sheikh Zayed and 6th of October, or online for clients outside Giza and in Saudi Arabia.
 
 Your first step is a free 15-minute assessment with Counselor Sama, to match you with the right therapist. If your anger has been costing you more than it should, that's exactly what sessions are for.
+
+If you or someone else is in immediate danger, please call emergency services right away: EMERGENCY_NUMBERS_TODO.
 
 
 **Anger is a message worth hearing, not a feeling to fear.**`,
