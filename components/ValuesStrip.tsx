@@ -29,7 +29,7 @@ const values = [
   {
     icon: Leaf,
     title: "Where Healing Feels Natural",
-    desc: "Our New Giza clinic is designed to feel calm and welcoming from the moment you walk in.",
+    desc: "Our New Giza clinic, near Sheikh Zayed and 6th of October, is designed to feel calm and welcoming from the moment you walk in.",
   },
 ];
 

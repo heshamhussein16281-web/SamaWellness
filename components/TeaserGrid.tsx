@@ -35,7 +35,7 @@ export const teasers: Teaser[] = [
     imageWidth: 678,
     imageHeight: 510,
     title: "Our Services",
-    desc: "Individual, couples, child & teen therapy — at our New Giza clinic.",
+    desc: "Individual, couples, child & teen therapy — at our New Giza clinic near Sheikh Zayed.",
     cta: "Explore our services",
   },
   {
@@ -44,7 +44,7 @@ export const teasers: Teaser[] = [
     imageWidth: 993,
     imageHeight: 1240,
     title: "The Team Dedicated to Your Wellness",
-    desc: "Meet the therapists guiding your journey to healing.",
+    desc: "Meet our psychiatrist and therapists guiding your journey to healing.",
     cta: "Meet the team",
   },
   {
