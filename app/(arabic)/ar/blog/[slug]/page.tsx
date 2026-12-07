@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { blogPostsAr, getPostBySlugAr } from "@/lib/blog-data-ar";
+import { getRelatedPosts } from "@/lib/related-posts";
 import ScrollReveal from "@/components/ScrollReveal";
 import FinalCTAAr from "@/components/ar/FinalCTAAr";
 import BlogCTAAr from "@/components/ar/BlogCTAAr";
@@ -154,9 +155,7 @@ export default async function BlogPostPageAr({
   const post = getPostBySlugAr(slug);
   if (!post) notFound();
 
-  const otherPosts = blogPostsAr
-    .filter((p) => p.slug !== post.slug)
-    .slice(0, 3);
+  const otherPosts = getRelatedPosts(post, blogPostsAr, "/ar/blog");
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -179,6 +178,7 @@ export default async function BlogPostPageAr({
       },
     },
     datePublished: post.publishDate,
+    dateModified: post.updatedDate ?? post.publishDate,
     mainEntityOfPage: {
       "@type": "WebPage",
       "@id": `${SITE_URL}/ar/blog/${slug}`,
