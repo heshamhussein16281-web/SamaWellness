@@ -1330,7 +1330,7 @@ At Sama Wellness Therapy, we work with men from New Giza and Sheikh Zayed: profe
 
 Your first step is a free 15-minute assessment with Counselor Sama, so we can match you with the therapist best suited to what you're dealing with. If you've been carrying something on your own for too long, that's exactly what sessions are for.
 
-If you or someone else is in immediate danger, please call emergency services right away: EMERGENCY_NUMBERS_TODO.
+If you or someone else is in immediate danger, please call emergency services right away: ambulance <a style="color:var(--color-burgundy);text-decoration:underline;" href="tel:123">123</a>, police <a style="color:var(--color-burgundy);text-decoration:underline;" href="tel:122">122</a>. For psychological support at any hour, call the National Psychological Support Hotline (Ministry of Health): <a style="color:var(--color-burgundy);text-decoration:underline;" href="tel:16328">16328</a>.
 
 
 **Asking for help is a decision, not a weakness.**`,
@@ -1427,7 +1427,7 @@ At Sama Wellness Therapy, <a style="color:var(--color-burgundy);text-decoration:
 
 Your first step is a free 15-minute assessment with Counselor Sama, to match you with the right therapist. If your anger has been costing you more than it should, that's exactly what sessions are for.
 
-If you or someone else is in immediate danger, please call emergency services right away: EMERGENCY_NUMBERS_TODO.
+If you or someone else is in immediate danger, please call emergency services right away: ambulance <a style="color:var(--color-burgundy);text-decoration:underline;" href="tel:123">123</a>, police <a style="color:var(--color-burgundy);text-decoration:underline;" href="tel:122">122</a>. For psychological support at any hour, call the National Psychological Support Hotline (Ministry of Health): <a style="color:var(--color-burgundy);text-decoration:underline;" href="tel:16328">16328</a>.
 
 
 **Anger is a message worth hearing, not a feeling to fear.**`,
