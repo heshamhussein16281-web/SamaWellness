@@ -55,7 +55,7 @@ export default function ServicesAr() {
       {/* Online availability strip */}
       <div className="services-online-strip">
         <span className="services-online-strip__pill">
-          ✦ حضوريًا في عيادتنا بنيو جيزة، وأونلاين لعملائنا خارج الجيزة وفي السعودية ✦
+          ✦ حضوريًا في عيادتنا بنيو جيزة، وأونلاين لخارج الجيزة ✦
         </span>
       </div>
       </div>

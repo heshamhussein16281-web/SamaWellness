@@ -23,6 +23,12 @@ export interface BlogPost {
   // Only add this for posts with a genuine "Frequently Asked Questions"
   // section in `content` — keep the two in sync.
   faqs?: { question: string; answer: string }[];
+  // Optional: a named clinical reviewer for posts covering specialist topics
+  // (e.g. addiction) beyond the author's own scope of practice.
+  reviewedBy?: { name: string; title: string };
+  // Optional: source citations shown in a "References" section. Leave
+  // empty until sources are added post by post.
+  references?: { title: string; url: string; publisher?: string }[];
 }
 
 export const blogPosts: BlogPost[] = [
@@ -942,6 +948,7 @@ If you're already good, and you're ready to find out how much further you can go
     date: "November 2026",
     publishDate: "2026-11-02",
     author: "Counselor Sama",
+    reviewedBy: { name: "Kareem Nagi", title: "Addiction Counsellor (Behman Hospital, since 2013)" },
     content: `What do cocaine, a glass of whisky, a betting app, and a video game have in common?
 
 On the surface, very little. But inside the brain, they can follow the same path. Each can become a reliable way to feel relief, comfort, or excitement — until a person finds they keep returning to it even when it's costing them their health, money, relationships, or peace of mind.
