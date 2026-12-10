@@ -50,7 +50,7 @@ export default function LocalSeoServicesAr() {
         <div className="local-seo-ar__block">
           <h2 className="local-seo-ar__heading">علاج نفسي أونلاين</h2>
           <p className="services-intro-split__desc">
-            الجلسات الحضورية هي الأساس في عيادتنا بنيو جيزة. وللعملاء خارج الجيزة أو في السعودية، بنقدّم
+            الجلسات الحضورية هي الأساس في عيادتنا بنيو جيزة. وللعملاء في السعودية، بنقدّم
             جلسات أونلاين مع نفس المعالجين.
           </p>
         </div>

@@ -15,7 +15,7 @@ export default function WhoIsThisForGridAr() {
       <div className="who-for-grid__inner">
         <h2 className="who-for-grid__heading">المجالات اللي بنساعد فيها</h2>
         <p className="who-for-grid__subtext">
-          مهما كان اللي بتواجهه، معالجينا متدربين يساعدوك.
+          مهما كان اللي بتواجهه، معالجينا مؤهلين يساعدوك.
         </p>
         <div className="who-for-grid__grid">
           {conditions.map((c) => (

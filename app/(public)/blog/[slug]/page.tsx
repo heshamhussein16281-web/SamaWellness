@@ -4,9 +4,11 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { blogPosts, getPostBySlug } from "@/lib/blog-data";
 import { getRelatedPosts } from "@/lib/related-posts";
+import { formatLastUpdated } from "@/lib/format-date";
 import ScrollReveal from "@/components/ScrollReveal";
 import FinalCTA from "@/components/FinalCTA";
 import BlogCTA from "@/components/BlogCTA";
+import AuthorBox from "@/components/AuthorBox";
 
 const SITE_URL = "https://www.samawellnesstherapy.com";
 
@@ -164,7 +166,9 @@ export default async function BlogPostPage({
     image: `${SITE_URL}${post.image}`,
     author: {
       "@type": "Person",
-      name: post.author,
+      name: "Sama Eissa",
+      jobTitle: "Founder and Clinical Director",
+      alumniOf: "American University in Cairo",
       url: `${SITE_URL}/team`,
     },
     publisher: {
@@ -298,7 +302,8 @@ export default async function BlogPostPage({
               letterSpacing: "0.03em",
             }}
           >
-            {post.author} &middot; {post.readTime} &middot; {post.date}
+            {post.author} &middot; {post.readTime} &middot; {post.date} &middot;{" "}
+            {formatLastUpdated(post.updatedDate ?? post.publishDate, "en")}
           </p>
         </div>
 
@@ -313,6 +318,52 @@ export default async function BlogPostPage({
         />
 
         {renderMarkdown(post.content)}
+
+        {post.references && post.references.length > 0 && (
+          <div style={{ marginTop: "32px" }}>
+            <h2
+              style={{
+                fontFamily: "var(--font-display)",
+                fontSize: "1.5rem",
+                fontWeight: 400,
+                color: "var(--color-charcoal)",
+                marginBottom: "16px",
+                lineHeight: 1.3,
+              }}
+            >
+              References
+            </h2>
+            <ul
+              style={{
+                paddingLeft: "20px",
+                margin: 0,
+                fontFamily: "var(--font-body)",
+                fontSize: "14px",
+                lineHeight: 1.8,
+                color: "#666",
+              }}
+            >
+              {post.references.map((ref, i) => (
+                <li key={i} style={{ marginBottom: "6px" }}>
+                  <a
+                    href={ref.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{
+                      color: "var(--color-burgundy)",
+                      textDecoration: "underline",
+                    }}
+                  >
+                    {ref.title}
+                  </a>
+                  {ref.publisher ? ` — ${ref.publisher}` : null}
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+
+        <AuthorBox lang="en" reviewedBy={post.reviewedBy} />
 
         {/* CTA */}
         <BlogCTA />
