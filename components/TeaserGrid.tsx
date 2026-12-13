@@ -44,7 +44,7 @@ export const teasers: Teaser[] = [
     imageWidth: 993,
     imageHeight: 1240,
     title: "The Team Dedicated to Your Wellness",
-    desc: "Meet our psychiatrist and therapists guiding your journey to healing.",
+    desc: "Meet our psychologists, psychotherapists and psychiatrist, matched to you by Counselor Sama.",
     cta: "Meet the team",
   },
   {
