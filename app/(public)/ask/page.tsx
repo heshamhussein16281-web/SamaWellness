@@ -68,6 +68,14 @@ const faqJsonLd = {
     },
     {
       "@type": "Question",
+      name: "Do I need a psychologist or a psychiatrist?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "A psychologist helps you through talking therapy: understanding what you feel and building ways to cope. A psychiatrist is a medical doctor who can also prescribe medication when it's needed. Many people only need therapy, and some benefit from both. You don't have to decide alone: in your free 15-minute assessment, Counselor Sama will guide you to the right specialist on our team.",
+      },
+    },
+    {
+      "@type": "Question",
       name: "How do you match me with the right therapist?",
       acceptedAnswer: {
         "@type": "Answer",

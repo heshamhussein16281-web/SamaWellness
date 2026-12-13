@@ -25,7 +25,7 @@ export const therapists: Therapist[] = [
   {
     id: 2,
     name: "Sara El Shakankiri",
-    title: "Psychiatric & Counseling Psychologist",
+    title: "Psychiatrist",
     approach: "Systemic approach addressing individuals within family and marital context, emphasizing harmony between biological science and human experience.",
     image: "/team/sara-v3.webp",
     imageWidth: 239,

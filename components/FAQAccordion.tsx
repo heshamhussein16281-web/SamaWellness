@@ -37,6 +37,10 @@ const faqData: FAQCategory[] = [
         q: "How do I know which type of therapy is right for me — individual, couples, or teen?",
         a: "That's exactly what the free assessment call is for. Counselor Sama will talk with you about what you're experiencing and recommend the best approach — whether that's individual sessions for personal growth, couples therapy to strengthen your relationship, or teen therapy tailored to younger clients. You don't need to figure it out alone.",
       },
+      {
+        q: "Do I need a psychologist or a psychiatrist?",
+        a: "A psychologist helps you through talking therapy: understanding what you feel and building ways to cope. A psychiatrist is a medical doctor who can also prescribe medication when it's needed. Many people only need therapy, and some benefit from both. You don't have to decide alone: in your free 15-minute assessment, Counselor Sama will guide you to the right specialist on our team.",
+      },
     ],
   },
   {
