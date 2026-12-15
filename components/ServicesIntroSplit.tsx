@@ -19,8 +19,8 @@ export default function ServicesIntroSplit() {
           </p>
           <p className="services-intro-split__desc">
             Sessions are held in person at our New Giza clinic, near Sheikh Zayed and 6th of
-            October. Online sessions are available for clients outside Giza and in Saudi
-            Arabia. Our services include individual therapy, couples and premarital
+            October. For clients living outside Egypt, sessions are also available online.
+            Our services include individual therapy, couples and premarital
             counseling, therapy for children and teens, group therapy and psychiatry.
           </p>
         </div>

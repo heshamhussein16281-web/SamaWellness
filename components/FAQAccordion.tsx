@@ -94,7 +94,7 @@ const faqData: FAQCategory[] = [
     items: [
       {
         q: "Do you offer in-person sessions, online sessions, or both?",
-        a: "Yes — all our services are available both in-person at our New Giza clinic and online via secure video sessions. Online sessions are available for clients in Egypt, Saudi Arabia, and the wider Middle East, in both Arabic and English. Your session format is guided by Counselor Sama during your assessment.",
+        a: "Yes — all our services are available both in-person at our New Giza clinic and online via secure video sessions. Online sessions are available for clients living outside Egypt, including Saudi Arabia and the wider Middle East, in both Arabic and English. Your session format is guided by Counselor Sama during your assessment.",
       },
       {
         q: "How do I book an online session?",
