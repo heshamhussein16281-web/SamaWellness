@@ -18,7 +18,7 @@ export default function LocalSeoServicesAr() {
           </p>
         </div>
 
-        <div className="local-seo-ar__block">
+        <div className="local-seo-ar__block" id="sheikh-zayed-psychologist">
           <h2 className="local-seo-ar__heading">دكتور نفسي قريب من الشيخ زايد</h2>
           <p className="services-intro-split__desc">
             لو ساكن في الشيخ زايد، فالعيادة في نيو جيزة هي أقرب مكان تقدر تاخد فيه جلساتك حضوريًا. مفيش
@@ -26,7 +26,7 @@ export default function LocalSeoServicesAr() {
           </p>
         </div>
 
-        <div className="local-seo-ar__block">
+        <div className="local-seo-ar__block" id="october-6-therapist">
           <h2 className="local-seo-ar__heading">معالج نفسي لأهالي ٦ أكتوبر</h2>
           <p className="services-intro-split__desc">
             لو ساكن في ٦ أكتوبر، عيادتنا بنيو جيزة قريبة منك. بنقدّم علاج فردي واستشارات زوجية وجلسات
@@ -34,7 +34,7 @@ export default function LocalSeoServicesAr() {
           </p>
         </div>
 
-        <div className="local-seo-ar__block">
+        <div className="local-seo-ar__block" id="couples-counseling">
           <h2 className="local-seo-ar__heading">استشارات زوجية</h2>
           <p className="services-intro-split__desc">
             جلسات للأزواج مع معالجين مرخصين: تواصل أحسن، وحل للخلافات المتكررة، وقرارات مصيرية مع بعض.

@@ -3,7 +3,7 @@ import Link from "next/link";
 
 interface AuthorBoxProps {
   lang: "en" | "ar";
-  reviewedBy?: { name: string; title: string };
+  reviewedBy?: { name: string; title: string; href?: string; verbAr?: string };
 }
 
 const COPY = {
@@ -97,9 +97,18 @@ export default function AuthorBox({ lang, reviewedBy }: AuthorBoxProps) {
               marginBottom: "10px",
             }}
           >
-            {isAr
-              ? `راجعه: ${reviewedBy.name}، ${reviewedBy.title}`
-              : `Reviewed by ${reviewedBy.name}, ${reviewedBy.title}`}
+            {isAr ? `${reviewedBy.verbAr ?? "راجعه"}: ` : "Reviewed by "}
+            {reviewedBy.href ? (
+              <Link
+                href={reviewedBy.href}
+                style={{ color: "var(--color-burgundy)", textDecoration: "underline" }}
+              >
+                {reviewedBy.name}
+              </Link>
+            ) : (
+              reviewedBy.name
+            )}
+            {isAr ? `، ${reviewedBy.title}` : `, ${reviewedBy.title}`}
           </p>
         )}
         <Link
