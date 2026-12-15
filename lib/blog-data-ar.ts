@@ -1181,7 +1181,7 @@ CBT ليه دعم قوي من الأبحاث في صعوبات كتير، منه
     publishDate: "2026-11-19",
     updatedDate: "2026-12-15",
     author: "الكاونسلر سما",
-    reviewedBy: { name: "مارينا رويس", title: "أخصائية نفسية إرشادية", href: "/ar/team", verbAr: "راجعته" },
+    reviewedBy: { name: "محمد تركي", title: "أخصائي نفسي إكلينيكي", href: "/ar/team" },
     faqs: [
       {
         question: "إيه الفرق بين DBT و CBT؟",
@@ -1278,7 +1278,7 @@ DBT اتعمل في الأول للناس اللي مشاعرهم قوية جد�
     publishDate: "2026-12-02",
     updatedDate: "2026-12-15",
     author: "الكاونسلر سما",
-    reviewedBy: { name: "مارينا رويس", title: "أخصائية نفسية إرشادية", href: "/ar/team", verbAr: "راجعته" },
+    reviewedBy: { name: "محمد تركي", title: "أخصائي نفسي إكلينيكي", href: "/ar/team" },
     faqs: [
       {
         question: "ينفع أطلب معالج راجل؟",

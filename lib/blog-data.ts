@@ -1197,7 +1197,7 @@ Your first step is a 15-minute assessment with Counselor Sama, part of your firs
     publishDate: "2026-11-19",
     updatedDate: "2026-12-15",
     author: "Counselor Sama",
-    reviewedBy: { name: "Marina Rowes", title: "Counseling Psychologist", href: "/team" },
+    reviewedBy: { name: "Mohamed Torkey", title: "Clinical Psychologist", href: "/team" },
     faqs: [
       {
         question: "What's the difference between DBT and CBT?",
@@ -1294,7 +1294,7 @@ Not sure if DBT is the right fit? That's what your free 15-minute assessment wit
     publishDate: "2026-12-02",
     updatedDate: "2026-12-15",
     author: "Counselor Sama",
-    reviewedBy: { name: "Marina Rowes", title: "Counseling Psychologist", href: "/team" },
+    reviewedBy: { name: "Mohamed Torkey", title: "Clinical Psychologist", href: "/team" },
     faqs: [
       {
         question: "Can I ask for a male therapist?",
