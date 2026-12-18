@@ -3,6 +3,7 @@ import { useState, useEffect, useRef, useCallback } from "react";
 import { createPortal } from "react-dom";
 import { appendLeadCode, appendLeadCodeSync, getOrCreateLeadCode, getResolvedLeadCode, lockLeadCode, logLeadClick, pageLanguage } from "@/lib/leadCode";
 import { validatePhone, PHONE_ERROR_AR } from "@/lib/phone";
+import { useIsFridayCairo } from "@/lib/hooks/useIsFridayCairo";
 
 const WA_TEXT_DEFAULT = "%D8%A3%D9%86%D8%A7%20%D8%B9%D8%A7%D9%8A%D8%B2%2F%D8%A9%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%AA%D9%82%D9%8A%D9%8A%D9%85";
 const WA_BASE = "https://api.whatsapp.com/send?phone=201130946556&text=";
@@ -40,6 +41,7 @@ export default function BookingModalAr({ isOpen, onClose }: BookingModalArProps)
   const [phoneError, setPhoneError] = useState<string | null>(null);
   const [waHref, setWaHref] = useState(WA_BASE + WA_TEXT_DEFAULT);
   const nameRef = useRef<HTMLInputElement>(null);
+  const isFriday = useIsFridayCairo();
 
   useEffect(() => {
     let cancelled = false;
@@ -313,6 +315,12 @@ export default function BookingModalAr({ isOpen, onClose }: BookingModalArProps)
                   <a href={waHref} target="_blank" rel="noopener noreferrer" onClick={handleWaClick}>
                     واتساب
                   </a>.
+                </p>
+              )}
+
+              {isFriday && (
+                <p className="booking-modal__friday-note">
+                  الجمعة إجازة، هنكلّمك السبت الصبح. لو مستعجل، ابعتلنا واتساب.
                 </p>
               )}
 

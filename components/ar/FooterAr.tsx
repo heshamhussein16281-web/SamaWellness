@@ -2,8 +2,10 @@
 import Link from "next/link";
 import Image from "next/image";
 import { logLeadClick } from "@/lib/leadCode";
+import { useIsFridayCairo } from "@/lib/hooks/useIsFridayCairo";
 
 export default function FooterAr() {
+  const isFriday = useIsFridayCairo();
   return (
     <>
       <div className="footer-separator"></div>
@@ -29,10 +31,14 @@ export default function FooterAr() {
             <a href="mailto:info@samawellnesstherapy.com" className="footer__contact-link">
               info@samawellnesstherapy.com
             </a>
-            <span className="footer__contact-divider" aria-hidden="true">·</span>
-            <a href="tel:+201130946556" className="footer__contact-link" dir="ltr" onClick={() => logLeadClick("call")}>
-              +20 113 094 6556
-            </a>
+            {!isFriday && (
+              <>
+                <span className="footer__contact-divider" aria-hidden="true">·</span>
+                <a href="tel:+201130946556" className="footer__contact-link" dir="ltr" onClick={() => logLeadClick("call")}>
+                  +20 113 094 6556
+                </a>
+              </>
+            )}
             <span className="footer__contact-divider" aria-hidden="true">·</span>
             <a
               href="https://www.instagram.com/sama.wellness.therapy/"
