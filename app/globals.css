@@ -3702,6 +3702,14 @@ textarea.form-input {
   margin: 0;
   line-height: 1.5;
 }
+
+.booking-modal__friday-note {
+  font-family: var(--font-body);
+  font-size: 13px;
+  color: #777;
+  margin: 0;
+  line-height: 1.5;
+}
 .booking-modal__error a {
   color: var(--color-burgundy);
   font-weight: 600;
