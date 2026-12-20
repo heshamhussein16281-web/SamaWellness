@@ -59,7 +59,7 @@ export default function HeroAr() {
         margin: 0,
         lineHeight: 1.3,
       }}>
-        رعاية نفسية متخصصة في نيو جيزة، مصممة لرحلتك
+        معالج نفسي في نيو جيزة: رعاية متخصصة مصممة لرحلتك
       </h1>
 
       {/* Hero CTA button + subtext — constrained to right column for RTL */}

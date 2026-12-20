@@ -2,8 +2,10 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import dynamic from "next/dynamic";
 import { PhoneCall, UserCheck, HeartHandshake } from "lucide-react";
-import BookingModalAr from "./BookingModalAr";
+
+const BookingModalAr = dynamic(() => import("./BookingModalAr"), { ssr: false });
 
 const steps = [
   { icon: PhoneCall, title: "احجز تقييمك", desc: "مكالمة مجانية ١٥ دقيقة مع الكاونسلر سما." },
@@ -13,6 +15,7 @@ const steps = [
 
 export default function HowItWorksIconsAr() {
   const [isModalOpen, setIsModalOpen] = useState(false);
+  const [hasOpened, setHasOpened] = useState(false);
 
   return (
     <section className="how-it-works how-it-works--icons" aria-label="إزاي بنشتغل">
@@ -21,7 +24,7 @@ export default function HowItWorksIconsAr() {
         className="how-it-works__desc"
         style={{ textAlign: "center", maxWidth: "680px", margin: "0 auto var(--space-xl)" }}
       >
-        دكتور نفسي في عيادتنا بنيو جيزة، قريبة من الشيخ زايد و٦ أكتوبر، وللعملاء اللي عايشين برا مصر، الجلسات متاحة أونلاين.
+        معالجين نفسيين في عيادتنا بنيو جيزة، قريبة من الشيخ زايد و٦ أكتوبر، وللعملاء اللي عايشين برا مصر، الجلسات متاحة أونلاين.
       </p>
       <div className="how-it-works__grid">
         {steps.map((s, i) => {
@@ -53,7 +56,7 @@ export default function HowItWorksIconsAr() {
             <button
               key={s.title}
               type="button"
-              onClick={() => setIsModalOpen(true)}
+              onClick={() => { setHasOpened(true); setIsModalOpen(true); }}
               className="how-it-works__step how-it-works__step--clickable how-it-works__step--book"
               aria-label="احجز تقييمك المجاني"
             >
@@ -65,7 +68,7 @@ export default function HowItWorksIconsAr() {
           );
         })}
       </div>
-      <BookingModalAr isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />
+      {hasOpened && <BookingModalAr isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />}
     </section>
   );
 }

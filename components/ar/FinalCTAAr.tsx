@@ -1,9 +1,12 @@
 "use client";
 import { useState } from "react";
-import BookingModalAr from "./BookingModalAr";
+import dynamic from "next/dynamic";
+
+const BookingModalAr = dynamic(() => import("./BookingModalAr"), { ssr: false });
 
 export default function FinalCTAAr() {
   const [isModalOpen, setIsModalOpen] = useState(false);
+  const [hasOpened, setHasOpened] = useState(false);
 
   return (
     <>
@@ -14,14 +17,14 @@ export default function FinalCTAAr() {
             احجز تقييم مجاني ١٥ دقيقة وهنختارلك المعالج النفسي المناسب.
           </p>
           <button
-            onClick={() => setIsModalOpen(true)}
+            onClick={() => { setHasOpened(true); setIsModalOpen(true); }}
             className="final-cta__button"
           >
             احجز تقييمك
           </button>
         </div>
       </section>
-      <BookingModalAr isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />
+      {hasOpened && <BookingModalAr isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />}
     </>
   );
 }

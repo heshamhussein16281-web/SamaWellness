@@ -55,6 +55,8 @@ export default function FooterAr() {
             <p className="footer__copyright">
               © {new Date().getFullYear()} Sama Wellness Therapy. جميع الحقوق محفوظة.
             </p>
+            <span className="footer__contact-divider" aria-hidden="true">·</span>
+            <Link href="/ar/privacy" className="footer__bottom-link">سياسة الخصوصية</Link>
           </div>
         </div>
       </footer>
