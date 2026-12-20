@@ -3,10 +3,13 @@
    every other assessment CTA on the site — see Action 26. */
 "use client";
 import { useState } from "react";
-import BookingModalAr from "./BookingModalAr";
+import dynamic from "next/dynamic";
+
+const BookingModalAr = dynamic(() => import("./BookingModalAr"), { ssr: false });
 
 export default function MidCTAAr() {
   const [isModalOpen, setIsModalOpen] = useState(false);
+  const [hasOpened, setHasOpened] = useState(false);
 
   return (
     <section className="mid-cta" aria-label="احجز تقييم مجاني">
@@ -15,14 +18,14 @@ export default function MidCTAAr() {
           مش متأكد تبدأ منين؟&ensp;
           <button
             type="button"
-            onClick={() => setIsModalOpen(true)}
+            onClick={() => { setHasOpened(true); setIsModalOpen(true); }}
             className="mid-cta__link"
           >
             احجز تقييم مجاني ١٥ دقيقة&nbsp;&larr;
           </button>
         </p>
       </div>
-      <BookingModalAr isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />
+      {hasOpened && <BookingModalAr isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />}
     </section>
   );
 }

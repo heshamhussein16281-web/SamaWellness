@@ -21,6 +21,7 @@ const staticPages: StaticPage[] = [
   { path: "/rooms", priority: 0.7, changeFrequency: "monthly", enFile: "app/(public)/rooms/page.tsx", arFile: "app/(arabic)/ar/rooms/page.tsx" },
   { path: "/ask", priority: 0.7, changeFrequency: "weekly", enFile: "app/(public)/ask/page.tsx", arFile: "app/(arabic)/ar/ask/page.tsx" },
   { path: "/blog", priority: 0.8, changeFrequency: "weekly", enFile: "app/(public)/blog/page.tsx", arFile: "app/(arabic)/ar/blog/page.tsx" },
+  { path: "/privacy", priority: 0.3, changeFrequency: "monthly", enFile: "app/(public)/privacy/page.tsx", arFile: "app/(arabic)/ar/privacy/page.tsx" },
 ];
 
 // Real per-page "last updated" date, read from git history instead of a

@@ -63,6 +63,8 @@ export default function Footer() {
             <p className="footer__copyright">
               © {new Date().getFullYear()} Sama Wellness Therapy. All rights reserved.
             </p>
+            <span className="footer__contact-divider" aria-hidden="true">·</span>
+            <a href="/privacy" className="footer__bottom-link">Privacy Policy</a>
           </div>
         </div>
       </footer>

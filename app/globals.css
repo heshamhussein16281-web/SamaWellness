@@ -1143,6 +1143,8 @@ textarea.form-input {
   display: flex;
   align-items: center;
   justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
 }
 .footer__copyright {
   font-family: var(--font-ui);
@@ -1151,6 +1153,19 @@ textarea.form-input {
   letter-spacing: 0.15em;
   text-transform: uppercase;
   color: rgba(45, 74, 70, 0.3);
+}
+.footer__bottom-link {
+  font-family: var(--font-ui);
+  font-size: 9px;
+  font-weight: 300;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: rgba(45, 74, 70, 0.3);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+.footer__bottom-link:hover {
+  color: var(--color-nav-text);
 }
 
 
@@ -2143,6 +2158,62 @@ textarea.form-input {
 }
 
 /* ========================================
+   LEGAL PAGE (Privacy Policy, simple text pages)
+   ======================================== */
+
+.legal-page {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 var(--space-lg) var(--space-2xl) var(--space-lg);
+}
+
+.legal-page__meta {
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--color-charcoal);
+  opacity: 0.65;
+  margin: 0 0 var(--space-lg) 0;
+  text-align: center;
+}
+
+.legal-page__intro {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--color-charcoal);
+  margin: 0 0 var(--space-xl) 0;
+}
+
+.legal-page__section {
+  margin: 0 0 var(--space-xl) 0;
+}
+
+.legal-page__section h2 {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: var(--color-nav-text);
+  margin: 0 0 var(--space-sm) 0;
+}
+
+.legal-page__section p,
+.legal-page__section li {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--color-charcoal);
+}
+
+.legal-page__section ul {
+  margin: 0;
+  padding-inline-start: 22px;
+}
+
+.legal-page__section li + li {
+  margin-top: 6px;
+}
+
+/* ========================================
    STATS STRIP COMPONENT (preview only)
    ======================================== */
 
@@ -2660,6 +2731,27 @@ textarea.form-input {
   }
   .testimonials--rotating .testimonials__text {
     font-size: 1.2rem;
+  }
+}
+
+/* ========================================
+   HERO INTRO (Arabic home only)
+   ======================================== */
+
+.hero-intro-ar {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: var(--space-md) var(--space-lg) 0;
+  font-family: var(--font-body);
+  font-size: 20px;
+  line-height: 1.6;
+  color: var(--color-charcoal);
+  text-align: center;
+}
+@media (max-width: 768px) {
+  .hero-intro-ar {
+    font-size: 16px;
+    padding: var(--space-sm) var(--space-md) 0;
   }
 }
 

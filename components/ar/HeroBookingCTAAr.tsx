@@ -1,14 +1,17 @@
 "use client";
 import { useState } from "react";
-import BookingModalAr from "./BookingModalAr";
+import dynamic from "next/dynamic";
+
+const BookingModalAr = dynamic(() => import("./BookingModalAr"), { ssr: false });
 
 export default function HeroBookingCTAAr() {
   const [isModalOpen, setIsModalOpen] = useState(false);
+  const [hasOpened, setHasOpened] = useState(false);
 
   return (
     <>
       <button
-        onClick={() => setIsModalOpen(true)}
+        onClick={() => { setHasOpened(true); setIsModalOpen(true); }}
         className="hero-cta"
         style={{
           display: "inline-flex",
@@ -30,7 +33,7 @@ export default function HeroBookingCTAAr() {
       >
         احجز تقييمك
       </button>
-      <BookingModalAr isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />
+      {hasOpened && <BookingModalAr isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />}
     </>
   );
 }
