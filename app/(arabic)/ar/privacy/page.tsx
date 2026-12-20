@@ -22,7 +22,7 @@ export default function PrivacyPageAr() {
     <>
       <PageHeroAr eyebrow="قانوني" title="سياسة الخصوصية" />
       <div className="legal-page">
-        <p className="legal-page__meta">آخر تحديث: [DATE OF MERGE]</p>
+        <p className="legal-page__meta">آخر تحديث: ٢٠ ديسمبر ٢٠٢٦</p>
 
         <p className="legal-page__intro">
           سما ويلنس ثيرابي بتدير الموقع ده. الصفحة دي بتوضح إيه المعلومات اللي بنجمعها من خلال الموقع وبنستخدمها إزاي.
@@ -33,7 +33,7 @@ export default function PrivacyPageAr() {
           <ul>
             <li>لما تملا فورم الحجز: اسمك، رقم موبايلك، الوقت اللي يناسبك، نوع الجلسة، وأي ملاحظة تحب تكتبها.</li>
             <li>لما تدوس على واتساب أو اتصال أو احجز في الموقع: وقت الضغطة، الصفحة، وكود مرتبط بالإعلان اللي جيت منه (لو موجود).</li>
-            <li>بيانات استخدام مجهولة الهوية من خلال Google Analytics وGoogle Ads وGoogle Tag Manager وMicrosoft Clarity (زي الصفحات اللي زرتها ونوع الجهاز)، باستخدام الكوكيز أو تقنيات مشابهة.</li>
+            <li>بيانات استخدام مجهولة الهوية من خلال أدوات زي: Google Analytics، Google Ads، Google Tag Manager، وMicrosoft Clarity (زي الصفحات اللي زرتها ونوع الجهاز)، باستخدام الكوكيز أو تقنيات مشابهة.</li>
           </ul>
         </div>
 
@@ -61,7 +61,7 @@ export default function PrivacyPageAr() {
         <div className="legal-page__section">
           <h2>بنحتفظ بيها قد إيه</h2>
           <p>
-            بيانات فورم الحجز بتتحفظ لمدة [مدة الاحتفاظ — يأكدها هشام] وبعدين بتتمسح.
+            بيانات فورم الحجز بتتحفظ لمدة ١٢ شهر وبعدين بتتمسح.
           </p>
         </div>
 

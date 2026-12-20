@@ -22,10 +22,10 @@ export default function PrivacyPage() {
     <>
       <PageHero eyebrow="Legal" title="Privacy Policy" />
       <div className="legal-page">
-        <p className="legal-page__meta">Last updated: [DATE OF MERGE]</p>
+        <p className="legal-page__meta">Last updated: 20 December 2026</p>
 
         <p className="legal-page__intro">
-          Sama Wellness Therapy (&quot;we&quot;) runs this website. This page explains what information we collect through the website and how we use it.
+          Sama Wellness Therapy runs this website. This page explains what information we collect through the website and how we use it.
         </p>
 
         <div className="legal-page__section">
@@ -61,7 +61,7 @@ export default function PrivacyPage() {
         <div className="legal-page__section">
           <h2>How long we keep it</h2>
           <p>
-            Booking-form details are kept for [RETENTION PERIOD — Hesham to confirm] and then deleted.
+            Booking-form details are kept for 12 months and then deleted.
           </p>
         </div>
 
