@@ -89,6 +89,23 @@ function writeStored(info: LeadCodeInfo): void {
   }
 }
 
+/** Reads a gclid/gbraid/wbraid straight off the current URL, independent
+ *  of any stored code — used to detect a NEW ad click on page load (see
+ *  ensureLeadCodeStarted), as opposed to detectSource()'s first-touch-only
+ *  classification. */
+function getUrlClickId(): string | null {
+  if (typeof window === "undefined") return null;
+  try {
+    const params = new URLSearchParams(window.location.search);
+    for (const p of CLICK_ID_PARAMS) {
+      if (params.has(p)) return params.get(p);
+    }
+    return null;
+  } catch {
+    return null;
+  }
+}
+
 /** First-touch source detection. Only meaningful on the FIRST page view
  *  of a session — document.referrer is empty/internal on later internal
  *  navigations, exactly like the existing gclid capture in sourceTag.ts. */
@@ -177,17 +194,44 @@ async function fetchRealCode(source: LeadSource, gclid: string | null): Promise<
 /** Kicks off the background fetch for a real, sequential code. Safe to
  *  call multiple times — only the first call actually starts a fetch.
  *  Does nothing if a code (real or fallback) is already committed, or
- *  one was already cached from a previous page view this visit. */
+ *  one was already cached from a previous page view this visit.
+ *
+ *  Exception: if the URL carries a gclid/gbraid/wbraid that differs from
+ *  the one already stored, this is a NEW ad visit (e.g. a visitor who
+ *  first came direct and is now arriving through an ad) — a fresh G code
+ *  is always issued and stored, replacing whatever was there before, even
+ *  if a different code is already committed/locked for this page view. A
+ *  reload with the SAME click id, or any page view with no click id at
+ *  all, keeps reusing the stored code exactly as before. */
 export function ensureLeadCodeStarted(): void {
-  if (typeof window === "undefined" || fetchStarted) return;
+  if (typeof window === "undefined") return;
+  const urlClickId = getUrlClickId();
   const existing = readStored();
-  if (existing) {
+  const isFreshAdClick = urlClickId !== null && (!existing || existing.gclid !== urlClickId);
+
+  if (!isFreshAdClick && existing) {
+    if (fetchStarted) return;
     committed = { code: existing.code, source: existing.source, gclid: existing.gclid, landingPage: existing.landingPage };
     committedIsFallback = false;
     locked = true; // a code from a previous page view is already final
     return;
   }
+
+  if (fetchStarted) return;
   fetchStarted = true;
+
+  if (isFreshAdClick) {
+    const landingPage = window.location.pathname;
+    fetchRealCode("G", urlClickId).then((code) => {
+      const info: LeadCodeInfo = { code: code || randomFallbackCode("G"), source: "G", gclid: urlClickId, landingPage };
+      committed = info;
+      committedIsFallback = !code;
+      locked = false;
+      writeStored(info);
+    });
+    return;
+  }
+
   const { source, gclid } = detectSource();
   const landingPage = window.location.pathname;
   fetchRealCode(source, gclid).then((code) => {
@@ -224,6 +268,14 @@ export function getResolvedLeadCode(): LeadCodeInfo | null {
   if (committed) return committed;
   const existing = readStored();
   if (existing) {
+    const urlClickId = getUrlClickId();
+    if (urlClickId !== null && urlClickId !== existing.gclid) {
+      // A new ad click on this page load — don't resolve to the stale
+      // stored code. Let the caller fall back (detectSource() picks up
+      // this same click id fresh); ensureLeadCodeStarted()'s background
+      // fetch will also replace the stored code with a real one shortly.
+      return null;
+    }
     committed = { code: existing.code, source: existing.source, gclid: existing.gclid, landingPage: existing.landingPage };
     committedIsFallback = false;
     locked = true; // a code from a previous page view is already final
@@ -262,23 +314,24 @@ export async function getOrCreateLeadCode(): Promise<LeadCodeInfo> {
   return committed || commitFallbackNow();
 }
 
-/** Appends the lead code to an already percent-encoded WhatsApp text
- *  string, e.g. "I%27d%20like..." -> "I%27d%20like...%20G104".
- *  Replaces the old appendSourceSuffix() " ·G" marker. Resolves
- *  immediately if a code is already committed; otherwise waits like
- *  getOrCreateLeadCode() — use this for setting an href in a useEffect,
- *  NOT inside a click handler. */
+/** Primes/resolves the lead code so it's ready for the tap-logging call
+ *  that follows (logLeadClick), but no longer embeds it in the WhatsApp
+ *  pre-filled text — the message itself must read as plain text, with no
+ *  code anywhere. Resolves immediately if a code is already committed;
+ *  otherwise waits like getOrCreateLeadCode() — use this for setting an
+ *  href in a useEffect, NOT inside a click handler. */
 export async function appendLeadCode(encodedText: string): Promise<string> {
-  const { code } = await getOrCreateLeadCode();
-  return `${encodedText}%20${code}`;
+  await getOrCreateLeadCode();
+  return encodedText;
 }
 
 /** Synchronous version for use in a WhatsApp link's onClick handler:
- *  returns the already-resolved code, or commits+returns a fallback
- *  immediately if nothing has resolved yet. Never awaits. */
+ *  primes the lead code (committing a fallback immediately if nothing has
+ *  resolved yet) so it's ready for tap-logging, but returns the pre-filled
+ *  text unchanged — never embeds the code in the message. Never awaits. */
 export function appendLeadCodeSync(encodedText: string): string {
-  const info = getResolvedLeadCode() || commitFallbackNow();
-  return `${encodedText}%20${info.code}`;
+  getResolvedLeadCode() || commitFallbackNow();
+  return encodedText;
 }
 
 export function pageLanguage(): "ar" | "en" {
