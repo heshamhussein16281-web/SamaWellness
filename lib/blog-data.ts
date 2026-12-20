@@ -1061,7 +1061,7 @@ Whether you're worried about yourself or about someone you love — if that's wh
     readTime: "6 min read",
     date: "November 2026",
     publishDate: "2026-11-11",
-    updatedDate: "2026-12-15",
+    updatedDate: "2026-12-20",
     author: "Counselor Sama",
     reviewedBy: { name: "Marina Rowes", title: "Counseling Psychologist", href: "/team" },
     // NOTE: two internal links from the original content brief were removed
@@ -1145,6 +1145,23 @@ That between-session practice is a big part of why CBT works. The changes happen
 - **Behavioral activation:** reconnecting with meaningful activities to lift low mood
 - **Exposure:** facing feared situations step by step, so anxiety loses its grip
 - **Problem-solving:** breaking overwhelming problems into manageable steps
+
+## Common Thinking Traps (Cognitive Distortions)
+
+A big part of CBT is learning to notice "thinking traps": automatic patterns that make situations feel worse than they are. Most people recognise at least a few of these in themselves:
+
+1. **Personalization:** blaming yourself for things outside your control. *"My friend is quiet today. I must have done something wrong."*
+2. **Black-and-white thinking:** seeing things as all good or all bad, with nothing in between. *"If it isn't perfect, it's a failure."*
+3. **Overgeneralization:** treating one bad event as a pattern that will always repeat. *"I didn't get this job. I'll never find work."*
+4. **Mental filtering:** focusing only on the negative and ignoring what went well. *"One mistake ruined the whole presentation."*
+5. **Mind reading:** assuming you know what others think of you or what they'll do. *"They didn't reply. They must find me annoying."*
+6. **Jumping to conclusions:** deciding how things will turn out without enough evidence. *"My manager wants to see me. I'm going to be fired."*
+7. **Magnification and minimization:** blowing up problems and mistakes, and shrinking your strengths and successes. *"Anyone could have done that. It doesn't count."*
+8. **Should statements:** rigid rules about how you or others must behave. *"I should be able to handle this on my own."*
+9. **Emotional reasoning:** treating a feeling as proof of a fact. *"I feel like a failure, so I must be one."*
+10. **Labeling:** turning one action into a fixed label. *"I made a mistake, so I'm an idiot."*
+
+Spotting these traps doesn't mean your feelings aren't real. It gives you room to step back, check the evidence, and find a more balanced way to see the situation. That's what CBT practises, session by session.
 
 ## Frequently Asked Questions
 
