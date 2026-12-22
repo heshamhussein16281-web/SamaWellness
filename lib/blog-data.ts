@@ -715,7 +715,7 @@ At Sama Wellness Therapy, several of our therapists are trained in CBT and DBT, 
     slug: "is-online-therapy-right-for-you",
     title: "Is Online Therapy Right for You?",
     metaTitle: "Is Online Therapy Right for You? | Sama Wellness",
-    metaDescription: "Wondering if online therapy is right for you? Our online sessions are for clients living outside Egypt — how they compare to in-person therapy and who benefits most.",
+    metaDescription: "Wondering if online therapy is right for you? Here's how online sessions compare to in-person therapy and who benefits most.",
     updatedDate: "2026-12-15",
     excerpt: "Online therapy has proven to be an effective option for many — but is it right for your situation? Here's an honest look at when it works well, and when in-person is the better fit.",
     category: "Therapy Insights",
@@ -724,7 +724,7 @@ At Sama Wellness Therapy, several of our therapists are trained in CBT and DBT, 
     date: "September 2026",
     publishDate: "2026-09-22",
     author: "Counselor Sama",
-    content: `Our online sessions are for clients living outside Egypt. If you're in Egypt, we see you in person at our New Giza clinic, near Sheikh Zayed.
+    content: `Sessions are held in person at our New Giza clinic, near Sheikh Zayed, and are also available online.
 
 A few years ago, the idea of sitting with a therapist through a screen felt like a compromise — something you did when you couldn't get to a clinic. That perception has shifted significantly. Online therapy has proven to be an effective option for many mental health concerns, including anxiety, depression, relationship difficulties, and stress management — making quality therapeutic support accessible to people who might not otherwise have it.
 
@@ -734,7 +734,7 @@ That said, in-person therapy remains the gold standard for depth of connection a
 
 Online therapy tends to be a strong fit when:
 
-- **Distance or location is a barrier.** You may be based in Saudi Arabia, the Gulf, or elsewhere outside Egypt, and looking for a therapist who speaks your language and genuinely understands your cultural context. Online sessions remove the geographic constraint entirely.
+- **Distance or location is a barrier.** Traffic, travel, or simply being based far from New Giza can make in-person sessions hard to keep up with. Online sessions remove that constraint entirely.
 - **You feel more comfortable in your own space.** Some clients find they open up more easily from home. There's no waiting room, no commute afterward where you're still processing — you're already in a place that feels safe.
 
 ## When In-Person Is the Better Fit
@@ -746,7 +746,7 @@ There are situations where in-person therapy is clearly the stronger choice:
 - **You're in active crisis.** If you're experiencing severe distress, in-person care provides a level of immediate support and safety that a screen can't replicate.
 - **You have the option to come in person.** When logistics aren't a barrier, in-person sessions offer a richness of connection — the shared physical space, the nonverbal cues, the dedicated environment — that is difficult to fully match through a screen.
 
-This isn't a decision you need to make alone. If you're outside Egypt, your free assessment with Counselor Sama is specifically designed to help determine whether online sessions are the right fit, based on your individual needs, not a one-size-fits-all recommendation.
+This isn't a decision you need to make alone. Your free assessment with Counselor Sama is specifically designed to help determine whether online or in-person sessions are the right fit, based on your individual needs, not a one-size-fits-all recommendation.
 
 ## What an Online Session Actually Looks Like
 
@@ -759,7 +759,7 @@ If you haven't done online therapy before, here's what to expect:
 
 ## Who We Work With Online
 
-Our online sessions are available for clients living outside Egypt, including Saudi Arabia and the wider Middle East. Many of our online clients are:
+Our online sessions are available to clients anywhere. Many of our online clients are:
 
 - Arabic-speaking professionals in Riyadh, Jeddah, or the Gulf who want therapy in their own language with a therapist who shares their cultural frame of reference
 - Egyptians living abroad who prefer a therapist based in Cairo
@@ -767,12 +767,12 @@ Our online sessions are available for clients living outside Egypt, including Sa
 
 ## The Assessment Comes First
 
-Whether you end up doing therapy online or in-person, the starting point is the same: a free 15-minute assessment with Counselor Sama. During this conversation, Sama will understand your concern and discuss your preferences, and if you're outside Egypt, help confirm whether online sessions are the right fit.
+Whether you end up doing therapy online or in-person, the starting point is the same: a free 15-minute assessment with Counselor Sama. During this conversation, Sama will understand your concern, discuss your preferences, and help confirm whether online or in-person sessions are the right fit.
 
 You don't need to decide on the format before reaching out. That's part of what the assessment is for.
 
 
-**Interested in exploring whether online therapy is right for you?** Reach out to Sama Wellness Therapy — +20 113 094 6556. We serve clients in person at our New Giza clinic, and online for clients outside Egypt, including Saudi Arabia and the Middle East, in both Arabic and English.`,
+**Interested in exploring whether online therapy is right for you?** Reach out to Sama Wellness Therapy — +20 113 094 6556. We serve clients in person at our New Giza clinic, and online, in both Arabic and English.`,
   },
   {
     slug: "premarital-counseling-communication-conflict",
@@ -840,7 +840,7 @@ The goal isn't to agree on everything. It's to know how to disagree well.
 
 At Sama Wellness Therapy, our founder and clinical director Sama Eissa works with engaged and newly married couples using <a style="color:var(--color-burgundy);text-decoration:underline;" href="/services">Gottman Method couples therapy</a>, alongside relationship therapist Samar Samy. Sessions focus on practical communication and conflict management skills that couples can use from the first conversation.
 
-Sessions are available in person at our New Giza clinic, serving couples across New Giza, Sheikh Zayed, and the wider Cairo area — and online for couples living outside Egypt, including Saudi Arabia and the Middle East. All sessions are available in Arabic and English.
+Sessions are held in person at our New Giza clinic, serving couples across New Giza, Sheikh Zayed, and the wider Cairo area, and are also available online. All sessions are available in Arabic and English.
 
 You don't need to be having problems to start. Your free 15-minute assessment with Counselor Sama is where that starts.
 
@@ -940,7 +940,7 @@ Athletes work with strength coaches, nutritionists, and physiotherapists not bec
 
 At our clinic in New Giza, serving athletes and sporting families from Sheikh Zayed, 6th of October, and across West Cairo, therapists on our team use CBT, DBT, and mindfulness-based approaches to help athletes build the mental side of their performance. Counseling psychologists <a style="color:var(--color-burgundy);text-decoration:underline;" href="/team">Alia El Meteni and Haidy El Masry</a> work with adolescents and adults, which suits both established athletes and young athletes in competitive academies.
 
-Because high-level athletes travel for camps and competitions, sessions are also available online for athletes based outside Egypt, including Saudi Arabia and the Middle East, in Arabic and English — so the work continues wherever your season takes you.
+Because high-level athletes travel for camps and competitions, sessions are also available online, in Arabic and English — so the work continues wherever your season takes you.
 
 If you're already good, and you're ready to find out how much further you can go — if that's where you are right now, that's exactly what sessions are for.
 
@@ -1088,7 +1088,7 @@ Whether you're worried about yourself or about someone you love — if that's wh
       {
         question: "Can CBT be done online?",
         answer:
-          "Yes, for clients living outside Egypt. If you're in Egypt, sessions are in person at our clinic in New Giza, near Sheikh Zayed.",
+          "Yes. Sessions are held in person at our clinic in New Giza, near Sheikh Zayed, and are also available online.",
       },
     ],
     content: `If you've ever looked into therapy, you've probably seen the letters CBT. It's one of the most widely used and most researched forms of therapy in the world, and for good reason. **CBT therapy**, or Cognitive Behavioral Therapy, is practical, structured, and focused on helping you change what's happening now, not just understand what happened before.
@@ -1171,7 +1171,7 @@ Spotting these traps doesn't mean your feelings aren't real. It gives you room t
 
 **Is CBT only about "thinking positive"?** No. CBT isn't about replacing problems with cheerful thoughts. It's about thinking more accurately and flexibly, and then acting in ways that help you, even when things are genuinely hard.
 
-**Can CBT be done online?** Yes, for clients living outside Egypt. If you're in Egypt, sessions are in person at our clinic in New Giza, near Sheikh Zayed.
+**Can CBT be done online?** Yes. Sessions are held in person at our clinic in New Giza, near Sheikh Zayed, and are also available online.
 
 ## CBT in New Giza, near Sheikh Zayed
 
@@ -1288,7 +1288,7 @@ Progress is gradual and practical. Over time, most people notice they're reactin
 
 ## DBT in New Giza, near Sheikh Zayed
 
-At Sama Wellness Therapy, several of our therapists use DBT alongside CBT and other approaches, including Alia El Meteni, Mohamed Torkey, Haidy El Masry and Nancy El Khatib. If your patterns run deeper than single moments, you might also be interested in schema therapy. Sessions are in Arabic and English, in person at our New Giza clinic near Sheikh Zayed and 6th of October, or online for clients outside Egypt, including Saudi Arabia.
+At Sama Wellness Therapy, several of our therapists use DBT alongside CBT and other approaches, including Alia El Meteni, Mohamed Torkey, Haidy El Masry and Nancy El Khatib. If your patterns run deeper than single moments, you might also be interested in schema therapy. Sessions are in Arabic and English, held in person at our New Giza clinic near Sheikh Zayed and 6th of October, and are also available online.
 
 Not sure if DBT is the right fit? That's what your free 15-minute assessment with Counselor Sama is for. It's how we match you with the right therapist.
 
@@ -1384,7 +1384,7 @@ There's a quiet kind of strength in deciding to understand yourself better, not 
 
 ## Therapy for Men in New Giza, near Sheikh Zayed
 
-At Sama Wellness Therapy, we work with men from New Giza and Sheikh Zayed: professionals, fathers, husbands, and young men just starting out. Our <a style="color:var(--color-burgundy);text-decoration:underline;" href="/services">therapy sessions</a> are private and confidential, in Arabic and English, in person at our New Giza clinic near Sheikh Zayed and 6th of October, or online for clients outside Egypt, including Saudi Arabia.
+At Sama Wellness Therapy, we work with men from New Giza and Sheikh Zayed: professionals, fathers, husbands, and young men just starting out. Our <a style="color:var(--color-burgundy);text-decoration:underline;" href="/services">therapy sessions</a> are private and confidential, in Arabic and English, held in person at our New Giza clinic near Sheikh Zayed and 6th of October, and are also available online.
 
 Your first step is a free 15-minute assessment with Counselor Sama, so we can match you with the therapist best suited to what you're dealing with. If you've been carrying something on your own for too long, that's exactly what sessions are for.
 
@@ -1482,7 +1482,7 @@ Therapy isn't about getting rid of anger. It's about understanding it, and choos
 
 ## Anger Support in New Giza, near Sheikh Zayed
 
-At Sama Wellness Therapy, <a style="color:var(--color-burgundy);text-decoration:underline;" href="/team">our therapists</a> work with <a style="color:var(--color-burgundy);text-decoration:underline;" href="/services">individuals and couples</a> from New Giza and Sheikh Zayed who want a better relationship with their anger. Sessions are confidential and in Arabic and English, in person at our New Giza clinic near Sheikh Zayed and 6th of October, or online for clients outside Egypt, including Saudi Arabia.
+At Sama Wellness Therapy, <a style="color:var(--color-burgundy);text-decoration:underline;" href="/team">our therapists</a> work with <a style="color:var(--color-burgundy);text-decoration:underline;" href="/services">individuals and couples</a> from New Giza and Sheikh Zayed who want a better relationship with their anger. Sessions are confidential and in Arabic and English, held in person at our New Giza clinic near Sheikh Zayed and 6th of October, and are also available online.
 
 Your first step is a free 15-minute assessment with Counselor Sama, to match you with the right therapist. If your anger has been costing you more than it should, that's exactly what sessions are for.
 

@@ -29,12 +29,73 @@ import LocalSeoServicesAr from "@/components/ar/LocalSeoServicesAr";
 import ProcessAr from "@/components/ar/ProcessAr";
 import WhoIsThisForGridAr from "@/components/ar/WhoIsThisForGridAr";
 import TestimonialsServicesAr from "@/components/ar/TestimonialsServicesAr";
+import ServicesFAQAr from "@/components/ar/ServicesFAQAr";
 import MidCTAAr from "@/components/ar/MidCTAAr";
 import FinalCTAAr from "@/components/ar/FinalCTAAr";
+
+const servicesFaqJsonLdAr = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: [
+    {
+      "@type": "Question",
+      name: "فين أقرب معالج نفسي للشيخ زايد؟",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "عيادتنا في نيو جيزة (ميدى تاون - B1 - C031) هي الأقرب لأهالي الشيخ زايد. مفيش لينا فرع في الشيخ زايد، والجلسات الحضورية بتتم في نيو جيزة.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "هل العيادة في نيو جيزة؟",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "أيوه، عيادتنا في ميدى تاون - B1 - C031، نيو جيزة، ٦ أكتوبر، محافظة الجيزة 12588.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "فيه معالج نفسي قريب لأهالي ٦ أكتوبر؟",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "عيادتنا بنيو جيزة قريبة من ٦ أكتوبر. بنقدّم علاج فردي واستشارات زوجية وجلسات جماعية مع أخصائيين نفسيين مرخصين، ومعانا طبيبة نفسية لو محتاج علاج دوائي.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "هل بتقدموا استشارات زوجية؟",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "أيوه. جلسات للأزواج مع معالجين مرخصين، وكمان استشارات للمقبلين على الزواج.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "إزاي أحجز؟",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "تواصل معانا على واتساب (+20 113 094 6556). بنبدأ بمكالمة تقييم مجانية ١٥ دقيقة مع الكاونسلر سما، وبعدها بتختارلك المعالج المناسب.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "هل في جلسات أونلاين؟",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "الجلسات حضورية في عيادتنا بنيو جيزة، قريبة من الشيخ زايد و٦ أكتوبر، ومتاحة كمان أونلاين.",
+      },
+    },
+  ],
+};
 
 export default function ServicesPageAr() {
   return (
     <>
+      <script
+        id="services-faq-jsonld-ar"
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(servicesFaqJsonLdAr) }}
+      />
       <PageHeroAr eyebrow="ما نقدمه" title="خدماتنا" />
       <ScrollReveal>
         <ServicesIntroSplitAr />
@@ -57,6 +118,9 @@ export default function ServicesPageAr() {
       </ScrollReveal>
       <ScrollReveal>
         <TestimonialsServicesAr />
+      </ScrollReveal>
+      <ScrollReveal>
+        <ServicesFAQAr />
       </ScrollReveal>
       <ScrollReveal>
         <FinalCTAAr />

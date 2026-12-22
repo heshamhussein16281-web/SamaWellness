@@ -24,7 +24,7 @@ export default function HowItWorksIconsAr() {
         className="how-it-works__desc"
         style={{ textAlign: "center", maxWidth: "680px", margin: "0 auto var(--space-xl)" }}
       >
-        معالجين نفسيين في عيادتنا بنيو جيزة، قريبة من الشيخ زايد و٦ أكتوبر، وللعملاء اللي عايشين برا مصر، الجلسات متاحة أونلاين.
+        معالجين نفسيين في عيادتنا بنيو جيزة، قريبة من الشيخ زايد و٦ أكتوبر، والجلسات متاحة كمان أونلاين.
       </p>
       <div className="how-it-works__grid">
         {steps.map((s, i) => {

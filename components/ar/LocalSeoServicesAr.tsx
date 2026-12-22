@@ -10,7 +10,7 @@ export default function LocalSeoServicesAr() {
         <div className="local-seo-ar__block">
           <h2 className="local-seo-ar__heading">دكتور نفسي في نيو جيزة</h2>
           <p className="services-intro-split__desc">
-            عيادتنا في ميدتاون، نيو جيزة. بتقابل معالجين مرخصين في مكان هادي مصمم عشان تحس بالراحة.
+            عيادتنا في ميدى تاون، نيو جيزة. بتقابل معالجين مرخصين في مكان هادي مصمم عشان تحس بالراحة.
             بنبدأ بتقييم مجاني ١٥ دقيقة، وبنختارلك بعده المعالج المناسب لحالتك.
           </p>
           <p className="services-intro-split__desc">
@@ -50,8 +50,8 @@ export default function LocalSeoServicesAr() {
         <div className="local-seo-ar__block">
           <h2 className="local-seo-ar__heading">علاج نفسي أونلاين</h2>
           <p className="services-intro-split__desc">
-            الجلسات الحضورية هي الأساس في عيادتنا بنيو جيزة، وللعملاء اللي عايشين برا مصر، الجلسات متاحة
-            أونلاين مع نفس المعالجين.
+            الجلسات حضورية في عيادتنا بنيو جيزة، قريبة من الشيخ زايد و٦ أكتوبر، ومتاحة كمان أونلاين
+            مع نفس المعالجين.
           </p>
         </div>
       </div>

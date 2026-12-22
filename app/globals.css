@@ -2040,7 +2040,7 @@ textarea.form-input {
     justify-content: center !important;
     gap: 20px !important;
     min-height: calc(100svh - 131px) !important;
-    padding: 16px 0 !important;
+    padding: 44px 0 16px !important;
     overflow: hidden !important;
   }
   .hero-text-elevate {

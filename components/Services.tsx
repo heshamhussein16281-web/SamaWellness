@@ -138,7 +138,7 @@ export default function Services() {
       {/* Online availability strip */}
       <div className="services-online-strip">
         <span className="services-online-strip__pill">
-          ✦ In person at our New Giza clinic. For clients living outside Egypt, sessions are also available online. ✦
+          ✦ In person at our New Giza clinic, near Sheikh Zayed and 6th of October — also available online ✦
         </span>
       </div>
       </div>

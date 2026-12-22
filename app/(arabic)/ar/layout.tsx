@@ -79,7 +79,7 @@ const jsonLdAr = {
   telephone: "+201130946556",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "ميدتاون - B1 - C031، نيو جيزة",
+    streetAddress: "ميدى تاون - B1 - C031، نيو جيزة",
     addressLocality: "٦ أكتوبر",
     addressRegion: "محافظة الجيزة",
     postalCode: "12588",
