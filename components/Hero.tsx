@@ -81,7 +81,7 @@ export default function Hero() {
           fontStyle: "italic",
           opacity: 0.85,
         }}>
-          A free 15-minute call to match you with the right therapist
+          In person in New Giza or online · Free 15-min call
         </p>
       </div>
 
