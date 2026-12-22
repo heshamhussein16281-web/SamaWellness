@@ -24,7 +24,7 @@ export default function FooterAr() {
             className="footer__address"
             dir="ltr"
           >
-            ميدتاون - B1 - C031، نيو جيزة، ٦ أكتوبر، محافظة الجيزة 12588
+            ميدى تاون - B1 - C031، نيو جيزة، ٦ أكتوبر، محافظة الجيزة 12588
           </a>
 
           <div className="footer__contact">

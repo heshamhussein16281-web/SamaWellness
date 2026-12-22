@@ -75,7 +75,7 @@ export default function PrivacyPageAr() {
         <div className="legal-page__section">
           <h2>للتواصل</h2>
           <p>
-            سما ويلنس ثيرابي، ميدتاون B1 – C031، نيو جيزة، ٦ أكتوبر، الجيزة 12588 · info@samawellnesstherapy.com · ‎+20 113 094 6556
+            سما ويلنس ثيرابي، ميدى تاون B1 – C031، نيو جيزة، ٦ أكتوبر، الجيزة 12588 · info@samawellnesstherapy.com · ‎+20 113 094 6556
           </p>
         </div>
       </div>
