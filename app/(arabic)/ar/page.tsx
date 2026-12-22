@@ -4,7 +4,6 @@
 "use client";
 import { useEffect } from "react";
 import HeroAr from "@/components/ar/HeroAr";
-import HeroIntroAr from "@/components/ar/HeroIntroAr";
 import ScrollReveal from "@/components/ScrollReveal";
 import ValuesStripAr from "@/components/ar/ValuesStripAr";
 import HowItWorksIconsAr from "@/components/ar/HowItWorksIconsAr";
@@ -26,7 +25,6 @@ export default function HomeAr() {
   return (
     <>
       <HeroAr />
-      <HeroIntroAr />
       <ScrollReveal>
         <ValuesStripAr />
       </ScrollReveal>
