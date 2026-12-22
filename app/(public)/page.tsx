@@ -16,8 +16,9 @@ import FinalCTA from "@/components/FinalCTA";
 export default function Home() {
   useEffect(() => {
     const scrollTimer = setTimeout(() => {
-      const scrollTop = window.innerWidth > 768 ? 120 : 60;
-      window.scrollTo({ top: scrollTop, behavior: "auto" });
+      if (window.innerWidth > 768) {
+        window.scrollTo({ top: 120, behavior: "auto" });
+      }
     }, 100);
     return () => clearTimeout(scrollTimer);
   }, []);
