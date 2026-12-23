@@ -688,6 +688,8 @@ Anxiety can show up as:
 - Avoidance of situations that trigger anxious feelings, which can quietly shrink a person's life over time
 - Difficulty concentrating, or a mind that jumps between worst-case scenarios
 
+Anxiety and <a style="color:var(--color-burgundy);text-decoration:underline;" href="/blog/sadness-vs-depression">depression</a> often overlap, and it isn't always easy to tell them apart on your own.
+
 ## How Therapy Actually Helps With Anxiety
 
 Anxiety therapy isn't about eliminating anxiety completely — some anxiety is a normal, even useful, part of being human. The goal is to change your relationship to it: understanding where it comes from, reducing its intensity and frequency, and building real tools to manage it when it shows up.
@@ -1064,11 +1066,10 @@ Whether you're worried about yourself or about someone you love — if that's wh
     updatedDate: "2026-12-20",
     author: "Counselor Sama",
     reviewedBy: { name: "Marina Rowes", title: "Counseling Psychologist", href: "/team" },
-    // NOTE: two internal links from the original content brief were removed
-    // because the target posts don't exist yet — add them back in once published:
-    //   "Depression"     -> /blog/sadness-vs-depression
+    // NOTE: one internal link from the original content brief was removed
+    // because the target post doesn't exist yet — add it back in once published:
     //   "schema therapy"  -> /blog/schema-therapy-repeating-patterns
-    // Mirror the same change in lib/blog-data-ar.ts (AR equivalents of the same words).
+    // Mirror the same change in lib/blog-data-ar.ts (AR equivalent of the same word).
     faqs: [
       {
         question: "How long does CBT take?",
@@ -1117,7 +1118,7 @@ The avoidance then seems to confirm the thought, and the loop tightens. CBT help
 CBT has strong research support for a wide range of difficulties, including:
 
 - <a style="color:var(--color-burgundy);text-decoration:underline;" href="/blog/understanding-anxiety-and-therapy">Anxiety</a>, panic attacks and constant worry
-- Depression and persistent low mood
+- <a style="color:var(--color-burgundy);text-decoration:underline;" href="/blog/sadness-vs-depression">Depression</a> and persistent low mood
 - OCD (obsessive-compulsive disorder)
 - Social anxiety and fear of judgment
 - Stress, burnout and perfectionism
@@ -1490,6 +1491,110 @@ If you or someone else is in immediate danger, please call emergency services ri
 
 
 **Anger is a message worth hearing, not a feeling to fear.**`,
+  },
+  {
+    slug: "sadness-vs-depression",
+    title: "Is It Sadness or Depression? How to Tell the Difference",
+    metaTitle: "Sadness vs Depression: How to Tell the Difference | Sama",
+    metaDescription:
+      "Feeling low for weeks? Learn the difference between sadness and depression, the signs to watch for, and how therapy for depression can help.",
+    excerpt:
+      "Everyone feels low sometimes. Depression isn't simply deeper sadness; it's losing access to the things that used to matter.",
+    category: "Self-Care",
+    image: "/BLOG/images/sadness-vs-depression.jpg",
+    readTime: "6 min read",
+    date: "December 2026",
+    publishDate: "2026-12-23",
+    author: "Counselor Sama",
+    faqs: [
+      {
+        question: "How long does depression last without treatment?",
+        answer:
+          "It varies. Some episodes ease within months, while others last much longer or come back. Getting support early usually shortens the episode and lowers the chance of it returning.",
+      },
+      {
+        question: "How do I find the right therapist for depression?",
+        answer:
+          "Look for a licensed therapist trained in evidence-based approaches such as CBT, and someone you feel comfortable talking to. Our guide on how to choose the right therapist walks through what to look for.",
+      },
+    ],
+    content: `Everyone feels low sometimes. A hard week, a disappointment, a loss: sadness is a normal and healthy response to life. But sometimes the low feeling doesn't lift, and you start to wonder whether it's something more. **Depression** isn't simply deeper sadness. It's a different experience, and knowing the difference can help you decide what you need.
+
+## What Sadness Usually Looks Like
+
+Sadness is usually connected to something. You can often name what's hurting: a conflict, a change, a loss. It comes in waves. You might cry, feel heavy for a few days, and still laugh at a friend's joke or enjoy a good meal in between.
+
+Sadness tends to ease with time, rest and support. It hurts, but it doesn't take everything else away with it.
+
+## What Depression Actually Is
+
+Depression is less about feeling sad and more about losing access to the things that used to matter. Many people describe it as flat, empty or numb rather than sad. Things you used to enjoy feel pointless. Getting out of bed, answering a message, or taking a shower can feel like too much.
+
+Psychologists call this loss of pleasure *anhedonia*, and it's one of the clearest signs that what you're feeling may be more than sadness. Depression also doesn't always need a clear reason. It can arrive when life looks fine from the outside, which often adds guilt on top: "I have no reason to feel like this."
+
+## Signs of Depression to Watch For
+
+The World Health Organization describes a depressive episode as low mood or loss of interest that lasts most of the day, nearly every day, for at least two weeks. Signs can include:
+
+- Feeling low, empty or hopeless most days
+- Losing interest in things you used to enjoy
+- Sleeping much more or much less than usual
+- Changes in appetite or weight
+- Feeling tired or drained even after rest
+- Trouble concentrating or making decisions
+- Feeling worthless or carrying heavy guilt
+- Pulling away from friends and family
+- Irritability, especially in men, which is often missed as a sign
+
+Depression often shows up alongside <a style="color:var(--color-burgundy);text-decoration:underline;" href="/blog/understanding-anxiety-and-therapy">anxiety</a>, and sometimes alongside burnout, so it can be hard to untangle on your own.
+
+## Why Depression Isn't Something to Push Through
+
+Many people try to wait it out or "be stronger." But depression isn't a sign of weakness or a lack of faith, and willpower alone rarely shifts it. Left without support, it can affect work, relationships and physical health, and it often lasts longer than it needs to.
+
+The good news is that depression is treatable. Most people who get the right support notice real change.
+
+## How Therapy for Depression Helps
+
+Therapy gives you a space to understand what's happening and to start moving again, at your own pace. Depending on what fits you, sessions might include:
+
+- <a style="color:var(--color-burgundy);text-decoration:underline;" href="/blog/cbt-therapy-explained">CBT</a> (Cognitive Behavioral Therapy), which helps you notice the harsh, automatic thoughts that keep depression going and test them against reality
+- Behavioral activation: small, manageable steps back towards the activities and people that give your life meaning
+- Exploring underlying patterns, such as loss, family dynamics or long-standing beliefs about yourself
+
+## Frequently Asked Questions
+
+**How long does depression last without treatment?** It varies. Some episodes ease within months, while others last much longer or come back. Getting support early usually shortens the episode and lowers the chance of it returning.
+
+**How do I find the right therapist for depression?** Look for a licensed therapist trained in evidence-based approaches such as CBT, and someone you feel comfortable talking to. Our guide on <a style="color:var(--color-burgundy);text-decoration:underline;" href="/blog/how-to-choose-the-right-therapist">how to choose the right therapist</a> walks through what to look for.
+
+## Depression Support in New Giza, near Sheikh Zayed
+
+At Sama Wellness Therapy, <a style="color:var(--color-burgundy);text-decoration:underline;" href="/team">our therapists</a> work with <a style="color:var(--color-burgundy);text-decoration:underline;" href="/services">adults and adolescents</a> from New Giza and Sheikh Zayed who are dealing with low mood and depression. Sessions are confidential and in Arabic and English, held in person at our New Giza clinic near Sheikh Zayed and 6th of October, and are also available online.
+
+Your first step is a free 15-minute assessment with Counselor Sama, to match you with the right therapist. If you're not sure what to expect, here's <a style="color:var(--color-burgundy);text-decoration:underline;" href="/blog/first-therapy-session-what-to-expect">what happens in a first therapy session</a>. If the heaviness has been with you for a while, that's exactly what sessions are for.
+
+If you or someone else is in immediate danger, please call emergency services right away: ambulance 123, police 122. For psychological support at any hour, call the National Psychological Support Hotline (Ministry of Health): 16328.
+
+
+**Depression is treatable, and you don't have to push through it alone.**`,
+    references: [
+      {
+        title: "Depression",
+        url: "https://www.who.int/news-room/fact-sheets/detail/depression",
+        publisher: "World Health Organization",
+      },
+      {
+        title: "Depression",
+        url: "https://www.nimh.nih.gov/health/topics/depression",
+        publisher: "National Institute of Mental Health",
+      },
+      {
+        title: "Depression in adults: treatment and management (NG222)",
+        url: "https://www.nice.org.uk/guidance/ng222",
+        publisher: "NICE",
+      },
+    ],
   },
 ];
 
