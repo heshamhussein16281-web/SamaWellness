@@ -2,10 +2,8 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import dynamic from "next/dynamic";
 import { PhoneCall, UserCheck, HeartHandshake } from "lucide-react";
-
-const BookingModalAr = dynamic(() => import("./BookingModalAr"), { ssr: false });
+import BookingModalAr from "./BookingModalAr";
 
 const steps = [
   { icon: PhoneCall, title: "احجز تقييمك", desc: "مكالمة مجانية ١٥ دقيقة مع الكاونسلر سما." },

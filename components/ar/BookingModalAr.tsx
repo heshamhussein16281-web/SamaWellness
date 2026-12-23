@@ -1,12 +1,13 @@
 "use client";
 import { useState, useEffect, useRef, useCallback } from "react";
 import { createPortal } from "react-dom";
-import { appendLeadCode, appendLeadCodeSync, getOrCreateLeadCode, getResolvedLeadCode, lockLeadCode, logLeadClick, pageLanguage } from "@/lib/leadCode";
+import { getOrCreateLeadCode, lockLeadCode, logLeadClick, pageLanguage } from "@/lib/leadCode";
 import { validatePhone, PHONE_ERROR_AR } from "@/lib/phone";
 import { useIsFridayCairo } from "@/lib/hooks/useIsFridayCairo";
 
 const WA_TEXT_DEFAULT = "%D8%A3%D9%86%D8%A7%20%D8%B9%D8%A7%D9%8A%D8%B2%2F%D8%A9%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%AA%D9%82%D9%8A%D9%8A%D9%85";
 const WA_BASE = "https://api.whatsapp.com/send?phone=201130946556&text=";
+const WA_HREF = WA_BASE + WA_TEXT_DEFAULT;
 
 function getSamaLead(): { ts: number; src: string } | null {
   try {
@@ -39,32 +40,15 @@ export default function BookingModalAr({ isOpen, onClose }: BookingModalArProps)
   const [status, setStatus] = useState<"idle" | "sending" | "success" | "error" | "duplicate">("idle");
   const [dupSrc, setDupSrc] = useState<string | null>(null);
   const [phoneError, setPhoneError] = useState<string | null>(null);
-  const [waHref, setWaHref] = useState(WA_BASE + WA_TEXT_DEFAULT);
   const nameRef = useRef<HTMLInputElement>(null);
   const isFriday = useIsFridayCairo();
 
-  useEffect(() => {
-    let cancelled = false;
-    (async () => {
-      const encoded = await appendLeadCode(WA_TEXT_DEFAULT);
-      if (!cancelled) setWaHref(WA_BASE + encoded);
-    })();
-    return () => { cancelled = true; };
-  }, []);
-
-  // Lead code must never delay opening WhatsApp (mobile popup blockers
-  // block window.open after any awaited gap). If the background fetch
-  // hasn't resolved yet, commit a fallback synchronously and open with
-  // it directly instead of relying on the (still-default) waHref state.
-  const handleWaClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
-    const resolved = getResolvedLeadCode();
-    if (!resolved) {
-      e.preventDefault();
-      window.open(WA_BASE + appendLeadCodeSync(WA_TEXT_DEFAULT), "_blank", "noopener,noreferrer");
+  // Non-blocking tap log via sendBeacon (inside logLeadClick) — never
+  // delays or interrupts the link's own navigation.
+  const handleWaClick = () => {
+    try {
       logLeadClick("whatsapp");
-      return;
-    }
-    logLeadClick("whatsapp", resolved);
+    } catch {}
   };
 
   useEffect(() => {
@@ -191,7 +175,7 @@ export default function BookingModalAr({ isOpen, onClose }: BookingModalArProps)
             </p>
             {dupSrc === "wa" && (
               <a
-                href={waHref}
+                href={WA_HREF}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="booking-modal__btn"
@@ -312,7 +296,7 @@ export default function BookingModalAr({ isOpen, onClose }: BookingModalArProps)
               {status === "error" && (
                 <p className="booking-modal__error">
                   حصل مشكلة. حاول/ي تاني أو كلمنا على{" "}
-                  <a href={waHref} target="_blank" rel="noopener noreferrer" onClick={handleWaClick}>
+                  <a href={WA_HREF} target="_blank" rel="noopener noreferrer" onClick={handleWaClick}>
                     واتساب
                   </a>.
                 </p>
@@ -333,12 +317,12 @@ export default function BookingModalAr({ isOpen, onClose }: BookingModalArProps)
                   {status === "sending" ? "جاري الإرسال…" : "احجز التقييم"}
                 </button>
                 <a
-                  href={waHref}
+                  href={WA_HREF}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="booking-modal__btn booking-modal__btn--outline"
                   style={{ textAlign: "center", textDecoration: "none" }}
-                  onClick={(e) => { handleWaClick(e); setSamaLead("wa"); setTimeout(resetAndClose, 300); }}
+                  onClick={() => { handleWaClick(); setSamaLead("wa"); setTimeout(resetAndClose, 300); }}
                 >
                   تواصل على واتساب
                 </a>
