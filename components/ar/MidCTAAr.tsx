@@ -3,9 +3,7 @@
    every other assessment CTA on the site — see Action 26. */
 "use client";
 import { useState } from "react";
-import dynamic from "next/dynamic";
-
-const BookingModalAr = dynamic(() => import("./BookingModalAr"), { ssr: false });
+import BookingModalAr from "./BookingModalAr";
 
 export default function MidCTAAr() {
   const [isModalOpen, setIsModalOpen] = useState(false);

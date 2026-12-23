@@ -1,8 +1,6 @@
 "use client";
 import { useState } from "react";
-import dynamic from "next/dynamic";
-
-const BookingModalAr = dynamic(() => import("./BookingModalAr"), { ssr: false });
+import BookingModalAr from "./BookingModalAr";
 
 export default function HeroBookingCTAAr() {
   const [isModalOpen, setIsModalOpen] = useState(false);

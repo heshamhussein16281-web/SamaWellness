@@ -1,40 +1,32 @@
 "use client";
 
-import { useState, useEffect } from "react";
-import { appendLeadCode, appendLeadCodeSync, logLeadClick, getResolvedLeadCode } from "@/lib/leadCode";
+import { logLeadClick } from "@/lib/leadCode";
 
 const WA_BASE = "https://api.whatsapp.com/send?phone=201130946556&text=";
 const TEXT_DEFAULT = "I%27d%20like%20to%20book%20an%20assessment";
 const TEXT_FORM = "I%20already%20submitted%20the%20booking%20form";
 const THREE_DAYS = 3 * 24 * 60 * 60 * 1000;
 
-export default function ContactButton() {
-  const [text, setText] = useState(TEXT_DEFAULT);
-  const [href, setHref] = useState(WA_BASE + TEXT_DEFAULT);
-
-  useEffect(() => {
-    let resolvedText = TEXT_DEFAULT;
-    try {
-      const raw = localStorage.getItem("sama_lead");
-      if (raw) {
-        const data = JSON.parse(raw);
-        if (Date.now() - data.ts > THREE_DAYS) {
-          localStorage.removeItem("sama_lead");
-        } else if (data.src === "form") {
-          resolvedText = TEXT_FORM;
-        }
+function resolveText(): string {
+  if (typeof window === "undefined") return TEXT_DEFAULT;
+  try {
+    const raw = localStorage.getItem("sama_lead");
+    if (raw) {
+      const data = JSON.parse(raw);
+      if (Date.now() - data.ts > THREE_DAYS) {
+        localStorage.removeItem("sama_lead");
+      } else if (data.src === "form") {
+        return TEXT_FORM;
       }
-    } catch {}
-    setText(resolvedText);
-    let cancelled = false;
-    (async () => {
-      const encoded = await appendLeadCode(resolvedText);
-      if (!cancelled) setHref(WA_BASE + encoded);
-    })();
-    return () => { cancelled = true; };
-  }, []);
+    }
+  } catch {}
+  return TEXT_DEFAULT;
+}
 
-  const handleClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
+export default function ContactButton() {
+  const href = WA_BASE + resolveText();
+
+  const handleClick = () => {
     try {
       const raw = localStorage.getItem("sama_lead");
       if (raw) {
@@ -50,19 +42,11 @@ export default function ContactButton() {
       }
     } catch {}
 
-    // Lead code must never delay opening WhatsApp (mobile popup blockers
-    // block window.open after any awaited gap). If the background fetch
-    // hasn't resolved yet, commit a fallback synchronously and open with
-    // it directly instead of relying on the (still-default) href.
-    const resolved = getResolvedLeadCode();
-    if (!resolved) {
-      e.preventDefault();
-      const fallbackHref = WA_BASE + appendLeadCodeSync(text);
-      window.open(fallbackHref, "_blank", "noopener,noreferrer");
+    // Non-blocking tap log via sendBeacon (inside logLeadClick) — never
+    // delays or interrupts the link's own navigation.
+    try {
       logLeadClick("whatsapp");
-      return;
-    }
-    logLeadClick("whatsapp", resolved);
+    } catch {}
   };
 
   return (
