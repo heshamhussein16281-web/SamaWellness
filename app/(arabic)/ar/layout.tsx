@@ -85,6 +85,17 @@ const jsonLdAr = {
     postalCode: "12588",
     addressCountry: "EG",
   },
+  geo: {
+    "@type": "GeoCoordinates",
+    latitude: 29.9897686,
+    longitude: 31.0658705,
+  },
+  openingHoursSpecification: [{
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
+    opens: "10:00",
+    closes: "22:00",
+  }],
   inLanguage: "ar",
   availableService: [
     { "@type": "MedicalTherapy", name: "العلاج الفردي" },

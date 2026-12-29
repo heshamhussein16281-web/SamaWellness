@@ -67,15 +67,15 @@ const jsonLd = {
   },
   "geo": {
     "@type": "GeoCoordinates",
-    "latitude": 29.9792,
-    "longitude": 31.0961
+    "latitude": 29.9897686,
+    "longitude": 31.0658705
   },
-  "openingHoursSpecification": {
+  "openingHoursSpecification": [{
     "@type": "OpeningHoursSpecification",
-    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Saturday", "Sunday"],
-    "opens": "09:00",
-    "closes": "21:00"
-  },
+    "dayOfWeek": ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
+    "opens": "10:00",
+    "closes": "22:00"
+  }],
   "medicalSpecialty": [
     "Psychiatry",
     "CounselingPsychology"
