@@ -66,6 +66,14 @@ export default function HowItWorksIconsAr() {
           );
         })}
       </div>
+      <p
+        className="how-it-works__desc"
+        style={{ textAlign: "center", maxWidth: "680px", margin: "var(--space-xl) auto 0" }}
+      >
+        عيادة سما ويلنس في ميدي تاون، مبنى B1، وحدة C031، نيو جيزة، قريبة من الشيخ زايد و٦ أكتوبر. فريقنا
+        فيه معالجين نفسيين وطبيبة نفسية لو احتجت دواء. مواعيدنا من السبت للخميس، من ١٠ صباحًا لـ ١٠ مساءً،
+        والجمعة إجازة. ولو مش قادر تيجي العيادة، الجلسة ممكن تبقى أونلاين.
+      </p>
       {hasOpened && <BookingModalAr isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />}
     </section>
   );

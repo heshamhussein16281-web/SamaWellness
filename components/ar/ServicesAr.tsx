@@ -32,8 +32,8 @@ export default function ServicesAr() {
       </h2>
 
       <div className="services-section__grid">
-        {services.map((s, i) => (
-          <article key={i} className="service-card">
+        {services.map((s, i) => {
+          const image = (
             <div className="service-card__image-wrap">
               <Image
                 src={s.image}
@@ -44,12 +44,32 @@ export default function ServicesAr() {
                 className="service-card__image"
               />
             </div>
+          );
+          const body = (
             <div className="service-card__body">
               <h3 className="service-card__title">{s.title}</h3>
               <p className="service-card__desc">{s.desc}</p>
             </div>
-          </article>
-        ))}
+          );
+
+          if (i === 1) {
+            return (
+              <article key={i} className="service-card">
+                <a href="#couples-counseling" className="service-card__link">
+                  {image}
+                  {body}
+                </a>
+              </article>
+            );
+          }
+
+          return (
+            <article key={i} className="service-card">
+              {image}
+              {body}
+            </article>
+          );
+        })}
       </div>
 
       {/* Online availability strip */}

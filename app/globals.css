@@ -1494,6 +1494,13 @@ textarea.form-input {
   flex-direction: column;
   height: 100%;
 }
+.service-card__link {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+}
 .service-card__image-wrap {
   margin: var(--services-card-pad) var(--services-card-pad) 0;
   overflow: hidden;
@@ -3180,6 +3187,39 @@ textarea.form-input {
 
 .local-seo-ar__link:hover {
   border-bottom-color: var(--color-burgundy);
+}
+
+.local-seo-ar__list {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  color: var(--color-charcoal);
+  line-height: 1.75;
+  opacity: 0.8;
+  margin: 0 0 var(--space-sm);
+  padding-right: 22px;
+  padding-left: 0;
+}
+
+/* Reusable inline booking-CTA button — AR services local-SEO blocks and
+   blog-post content (Action 44). Same handler/modal as every other
+   assessment CTA on the site; this class only covers its appearance. */
+.local-seo-ar__btn {
+  display: inline-block;
+  font-family: var(--font-ui);
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  color: var(--color-linen);
+  background-color: var(--color-burgundy);
+  padding: 12px 28px;
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: var(--transition-base);
+}
+
+.local-seo-ar__btn:hover {
+  opacity: 0.9;
 }
 
 /* ========================================

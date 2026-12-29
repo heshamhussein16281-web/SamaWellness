@@ -8,6 +8,7 @@ import { formatLastUpdated } from "@/lib/format-date";
 import ScrollReveal from "@/components/ScrollReveal";
 import FinalCTAAr from "@/components/ar/FinalCTAAr";
 import BlogCTAAr from "@/components/ar/BlogCTAAr";
+import InlineBookingButtonAr from "@/components/ar/InlineBookingButtonAr";
 import AuthorBox from "@/components/AuthorBox";
 
 const SITE_URL = "https://www.samawellnesstherapy.com";
@@ -118,6 +119,9 @@ function renderMarkdown(content: string) {
       );
     } else if (line.startsWith("- ")) {
       listItems.push(line.replace("- ", ""));
+    } else if (line.trim() === "{{BOOKING_CTA_BUTTON}}") {
+      flushList();
+      elements.push(<InlineBookingButtonAr key={i} />);
     } else if (line.trim() === "") {
       flushList();
     } else {
